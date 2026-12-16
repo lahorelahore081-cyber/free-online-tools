@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Use free online tools for word counting, age calculation, image compression and more. Fast, simple and easy to use.">
+  <meta name="keywords" content="free online tools, word counter, age calculator, image compressor, free tools">
+  <title>Free Online Tools - Simple & Free Tools</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #172033;
+    }
+    header {
+      background: #142b52;
+      color: white;
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    header h1 { margin: 0; font-size: 25px; }
+    header a { color: white; text-decoration: none; }
+    .hero {
+      text-align: center;
+      padding: 65px 20px;
+      background: linear-gradient(130deg, #173b70, #2879bd);
+      color: white;
+    }
+    .hero h2 { font-size: 38px; margin: 0 0 15px; }
+    .hero p { font-size: 17px; line-height: 1.6; }
+    .container { max-width: 1100px; margin: auto; padding: 35px 18px; }
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 24px;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(0,0,0,.06);
+    }
+    .card h3 { color: #174d86; margin-top: 0; }
+    textarea, input {
+      width: 100%;
+      padding: 12px;
+      margin: 9px 0;
+      border: 1px solid #ccd4df;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    textarea { min-height: 120px; resize: vertical; }
+    button {
+      background: #1769aa;
+      color: white;
+      border: 0;
+      padding: 12px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    button:hover { background: #104d80; }
+    .result { margin-top: 12px; font-weight: bold; line-height: 1.8; }
+    .coming { color: #68758a; font-size: 14px; }
+    footer {
+      background: #142b52;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 30px;
+    }
+    footer a { color: white; margin: 0 8px; }
+    @media(max-width:600px) {
+      .hero h2 { font-size: 29px; }
+      header { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Free Online Tools</h1>
+  <span>Simple • Fast • Free</span>
+</header>
+
+<section class="hero">
+  <h2>Free Online Tools for Everyone</h2>
+  <p>Useful tools to make your daily digital tasks easier.<br>
+  Fast, simple and easy to use.</p>
+</section>
+
+<main class="container">
+  <h2>Our Free Tools</h2>
+  <p>Choose a tool and get started.</p>
+
+  <div class="tools">
+
+    <section class="card">
+      <h3>Word Counter</h3>
+      <p>Count words and characters in your text instantly.</p>
+      <textarea id="textInput" placeholder="Type or paste your text here..."></textarea>
+      <div class="result" id="wordResult">
+        Words: 0 | Characters: 0
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Age Calculator</h3>
+      <p>Calculate your age using your date of birth.</p>
+      <label for="birthDate">Date of birth:</label>
+      <input type="date" id="birthDate">
+      <button onclick="calculateAge()">Calculate Age</button>
+      <div class="result" id="ageResult"></div>
+    </section>
+
+    <section class="card">
+      <h3>Image Compressor</h3>
+      <p>Reduce image file size for easier sharing.</p>
+      <p class="coming">Coming soon — under development.</p>
+    </section>
+
+    <section class="card">
+      <h3>Image Resizer</h3>
+      <p>Resize images for websites and social media.</p>
+      <p class="coming">Coming soon — under development.</p>
+    </section>
+
+    <section class="card">
+      <h3>JPG to PNG Converter</h3>
+      <p>Convert images between popular formats.</p>
+      <p class="coming">Coming soon — under development.</p>
+    </section>
+
+    <section class="card">
+      <h3>PDF Tools</h3>
+      <p>Helpful tools for working with PDF documents.</p>
+      <p class="coming">Coming soon — under development.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 Free Online Tools. All rights reserved.</p>
+  <p>Free tools for everyday digital tasks.</p>
+</footer>
+
+<script>
+  const textInput = document.getElementById("textInput");
+  const wordResult = document.getElementById("wordResult");
+
+  textInput.addEventListener("input", function () {
+    const text = textInput.value;
+    const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+    wordResult.textContent =
+      "Words: " + words + " | Characters: " + text.length;
+  });
+
+  function calculateAge() {
+    const value = document.getElementById("birthDate").value;
+    const result = document.getElementById("ageResult");
+
+    if (!value) {
+      result.textContent = "Please select your date of birth.";
+      return;
+    }
+
+    const birth = new Date(value + "T00:00:00");
+    const today = new Date();
+
+    if (birth > today) {
+      result.textContent = "Date of birth cannot be in the future.";
+      return;
+    }
+
+    let years = today.getFullYear() - birth.getFullYear();
+    let months = today.getMonth() - birth.getMonth();
+    let days = today.getDate() - birth.getDate();
+
+    if (days < 0) {
+      months--;
+      days += new Date(today.getFullYear(), today.getMonth(), 0).getDate();
+    }
+
+    if (months < 0) {
+      years--;
+      months += 12;
+    }
+
+    result.textContent =
+      "Your age: " + years + " years, " +
+      months + " months, and " + days + " days.";
+  }
+</script>
+
+</body>
+</html>
