@@ -1,189 +1,167 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
- <meta name="google-site-verification" content="Uq626cUPqCSW_43Z8xMpmPxFTXnxvx0hkFb8ECC3p70" />
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Use free online tools to count words, calculate age, compress and resize images, convert JPG to PNG, merge and split PDF files, and rotate PDF pages. Fast, simple and free.">
-<meta name="keywords" content="free online tools, free word counter, age calculator, image compressor, image resizer, JPG to PNG converter, PDF merger, PDF splitter, extract PDF pages, PDF page rotator">
-<meta name="robots" content="index,follow">
-<title>Free Online Tools - Word, Image &amp; PDF Tools</title>
+
+<html lang="en"><head>
+<meta content="Uq626cUPqCSW_43Z8xMpmPxFTXnxvx0hkFb8ECC3p70" name="google-site-verification"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Free online PDF, image, text and everyday tools. Merge, split, rotate, compress PDFs, remove image backgrounds and more." name="description"/>
+<meta content="free PDF tools, merge PDF, split PDF, compress PDF, PDF converter, image background remover, image compressor, image resizer, word counter, age calculator" name="keywords"/>
+<meta content="index,follow" name="robots"/>
+<title>Free Online Tools - PDF, Image, Text &amp; More</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f5f7fb;color:#172033}
-header{background:#142b52;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-header h1{margin:0;font-size:25px}
-header a{color:white;text-decoration:none}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}
-nav a:hover,footer a:hover{text-decoration:underline}
-.hero{text-align:center;padding:50px 20px;background:linear-gradient(130deg,#173b70,#2879bd);color:white}
-.hero h2{font-size:36px;margin:0 0 15px}
-.hero p{line-height:1.6}
-.container{max-width:1100px;margin:auto;padding:35px 18px}
-.search-wrap{max-width:650px;margin:25px auto 0;display:flex;gap:8px}
-.search-wrap input{margin:0;background:white}
-.search-wrap button{margin:0;white-space:nowrap}
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.card{background:white;padding:24px;border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.06)}
-.card h3{color:#174d86;margin-top:0}
-textarea,input,select{width:100%;padding:12px;margin:9px 0;border:1px solid #ccd4df;border-radius:8px;font-size:16px}
-textarea{min-height:120px;resize:vertical}
-input[type=range]{padding:0}
-input[type=checkbox]{width:auto}
-button{background:#1769aa;color:white;border:0;padding:12px 18px;border-radius:8px;cursor:pointer;font-size:15px;margin-top:8px}
-button:hover{background:#104d80}
-button:disabled{opacity:.6;cursor:not-allowed}
-.result{margin-top:12px;font-weight:bold;line-height:1.8;overflow-wrap:anywhere}
-.preview{display:block;max-width:100%;max-height:240px;margin-top:14px;border-radius:8px}
-.download-link{display:inline-block;margin-top:12px;background:#16834a;color:white;text-decoration:none;padding:12px 18px;border-radius:8px}
-.note{font-size:13px;color:#68758a;line-height:1.5}
-.page{display:none;background:white;padding:28px;border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.06);line-height:1.75}
-.page.active{display:block}
-.page h2{color:#174d86}
-.page a{color:#1769aa}
-footer{background:#142b52;color:white;text-align:center;padding:25px;margin-top:30px;line-height:1.8}
-footer a{color:white;margin:0 9px;text-decoration:none}
-.empty-message{display:none;text-align:center;padding:20px;color:#68758a}
-@media(max-width:600px){.hero h2{font-size:29px}header{justify-content:center}nav{justify-content:center}.search-wrap{flex-direction:column}.search-wrap button{width:100%}}
+:root{--red:#e94f43;--ink:#292b32;--muted:#737783;--bg:#f6f6f8;--line:#e7e8ed;--white:#fff;--shadow:0 8px 25px rgba(30,32,45,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.5}
+header{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,5vw,76px);position:sticky;top:0;z-index:30}header h1{margin:0;font-size:22px;font-weight:900;letter-spacing:-1px}header h1 a{color:#242630;text-decoration:none}header h1 a:before{content:"✦";color:var(--red);margin-right:8px}nav{display:flex;gap:8px;align-items:center}nav a{color:#4b4e58;text-decoration:none;font-size:13px;font-weight:700;padding:9px 12px;border-radius:8px}nav a:hover{background:#f5f5f7;color:var(--red)}
+.hero{background:linear-gradient(180deg,#fff 0%,#f5f5f8 100%);text-align:center;padding:42px 18px 26px}.hero-copy{max-width:790px;margin:auto}.hero-kicker{display:none}.hero h2{font-size:clamp(29px,4vw,43px);line-height:1.15;letter-spacing:-1.5px;margin:0 auto 9px;max-width:760px;color:#30313a}.hero h2 span{color:var(--red)}.hero p{font-size:14px;color:#777b85;max-width:690px;margin:0 auto 18px}.hero-art{display:none}
+.search-wrap{display:flex;gap:7px;max-width:600px;margin:19px auto 0;padding:5px;background:#fff;border:1px solid #e4e5eb;border-radius:11px;box-shadow:0 3px 14px rgba(20,20,30,.06)}.search-wrap input{flex:1;min-width:0;border:0!important;box-shadow:none!important;margin:0;padding:12px 14px;background:#fff!important}.search-wrap button{margin:0;background:var(--red);color:#fff;border-radius:8px;padding:11px 19px}
+.container{max-width:1250px;margin:auto;padding:22px clamp(14px,4vw,48px) 48px}#homePage>h2{font-size:23px;margin:0 0 14px;color:#292b32;letter-spacing:-.5px}.category-tabs{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin:0 auto 20px}.category-tabs button{background:#fff;color:#444751;border:1px solid #e4e5eb;padding:8px 13px;border-radius:20px;font-size:12px;font-weight:750;margin:0}.category-tabs button.active,.category-tabs button:hover{background:#2e3038;color:#fff;border-color:#2e3038;transform:none}.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;align-items:stretch}.card{position:relative;background:#fff;padding:18px 17px 16px;border:1px solid var(--line);border-radius:11px;box-shadow:0 2px 7px rgba(35,38,48,.035);transition:box-shadow .18s,border-color .18s;min-width:0;overflow:hidden}.card:hover{box-shadow:var(--shadow);border-color:#d2d4dc}.card:before{content:"";display:block;width:32px;height:32px;border-radius:7px;background:#fce9e6;margin-bottom:12px}.card h3{color:#30323b;margin:0 0 6px;font-size:15px;letter-spacing:-.2px}.card p{color:#777b85;font-size:11px;line-height:1.5;margin:0 0 12px}.card label{display:block;color:#444751;font-size:12px;font-weight:700;margin-top:10px}.card .note{font-size:11px!important}.card[data-category="image"]:before{background:#e8f2ff}.card[data-category="text"]:before{background:#f2eafa}.card[data-category="other"]:before{background:#e8f5ed}.card[data-coming="true"]{border-style:dashed;background:#fff}.coming-tag{display:inline-block;background:#f2f2f5;color:#777b85;padding:3px 7px;border-radius:5px;font-size:9px;font-weight:800;margin-bottom:8px}.card[hidden]{display:none!important}
+textarea,input,select{width:100%;padding:10px 11px;margin:7px 0;border:1px solid #dfe1e7;border-radius:8px;font-size:14px;color:var(--ink);background:#fff;font-family:inherit}textarea:focus,input:focus,select:focus{outline:none;border-color:#e58c84;box-shadow:0 0 0 3px rgba(233,79,67,.1)}textarea{min-height:110px;resize:vertical}input[type=range]{padding:0;accent-color:var(--red)}input[type=checkbox]{width:auto;accent-color:var(--red)}input[type=color]{height:42px;padding:4px}button{background:var(--red);color:#fff;border:0;padding:10px 15px;border-radius:8px;cursor:pointer;font-size:13px;font-weight:800;margin-top:7px}button:hover{filter:brightness(1.07)}button:disabled{opacity:.55;cursor:not-allowed}.result{margin-top:10px;padding:9px 11px;background:#f5f6f8;border:1px solid #e8e9ed;border-radius:8px;color:#444751;font-weight:700;font-size:12px;line-height:1.7;overflow-wrap:anywhere}.preview{display:block;max-width:100%;max-height:240px;margin-top:12px;border-radius:8px;border:1px solid var(--line)}.download-link{display:inline-block;margin-top:10px;background:#2e3038;color:#fff;text-decoration:none;padding:9px 13px;border-radius:7px;font-size:12px;font-weight:800}.note{font-size:11px!important;color:#858994!important;line-height:1.5!important;margin-top:9px!important}
+.page{display:none;background:#fff;padding:clamp(24px,5vw,42px);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);line-height:1.8;max-width:920px;margin:0 auto;color:#555965}.page.active{display:block}.page h2{color:#292b32;font-size:28px;margin:0 0 16px}.page h3{color:#444751;margin-top:24px}.page a{color:var(--red)}.empty-message{display:none;text-align:center;padding:24px;color:var(--muted);background:#fff;border:1px dashed #d5d6dd;border-radius:12px;margin-top:18px}
+.workflow-strip{margin:35px 0 10px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:13px;display:flex;align-items:center;justify-content:space-between;gap:18px}.workflow-strip h2{font-size:20px;margin:0 0 4px}.workflow-strip p{font-size:12px;color:var(--muted);margin:0}.workflow-strip button{white-space:nowrap}.workflow-note{display:none;margin-top:12px;padding:14px;background:#fff8e7;border:1px solid #f2e5bf;border-radius:10px;color:#66552a;font-size:13px}
+footer{background:#292a30;color:#c9cbd1;text-align:left;padding:32px clamp(18px,5vw,76px);margin-top:28px;font-size:12px}footer .footer-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1100px;margin:auto}footer h3{color:#fff;font-size:12px;text-transform:uppercase}footer a{display:block;color:#d4d5da;text-decoration:none;margin:7px 0}footer p{max-width:1100px;margin:24px auto 0;border-top:1px solid #45464e;padding-top:14px;color:#aaa}
+@media(max-width:760px){header{height:auto;position:relative;flex-direction:column;padding:13px;gap:8px}header h1{font-size:19px}nav{justify-content:center}.hero{padding:34px 15px 20px}.search-wrap{flex-direction:column}.search-wrap button{width:100%}.container{padding:20px 12px 35px}.tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.card{padding:14px 12px}.card h3{font-size:14px}.workflow-strip{align-items:flex-start;flex-direction:column}footer .footer-cols{grid-template-columns:repeat(2,1fr)}}@media(max-width:390px){.tools{grid-template-columns:1fr}.category-tabs{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 </style>
+<style id="premium-redesign">
+:root{--red:#e5322d;--ink:#25262b;--muted:#6b7280;--bg:#f7f7f8;--line:#e8e8eb;--white:#fff;--shadow:0 12px 32px rgba(25,28,35,.08)}
+body{background:#fff;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+header{height:76px;padding:0 max(5vw,24px);background:#fff;border-bottom:1px solid #ededf0;box-shadow:0 2px 12px rgba(20,20,25,.025)}
+header h1{font-size:25px;letter-spacing:-1.2px}header h1 a:before{content:"▰";display:inline-flex;align-items:center;justify-content:center;background:#e5322d;color:white;border-radius:8px;width:30px;height:30px;font-size:16px;margin-right:10px}
+nav{gap:5px}nav a{font-size:14px;padding:11px 15px;color:#45464c}nav a:hover{background:#fff0ef;color:#e5322d}
+.hero{background:linear-gradient(180deg,#fff 0%,#fff 68%,#fafafa 100%);padding:62px 18px 48px;border-bottom:1px solid #f0f0f1}.hero-copy{max-width:820px}.hero h2{font-size:clamp(36px,5vw,54px);line-height:1.08;letter-spacing:-2.5px;font-weight:800;color:#25262b;margin-bottom:17px}.hero h2 span{color:#e5322d}.hero p{font-size:17px;line-height:1.6;color:#666a73;max-width:650px;margin-bottom:28px}
+.search-wrap{max-width:700px;padding:7px;border:1px solid #dedee2;border-radius:14px;box-shadow:0 8px 28px rgba(20,20,30,.08);gap:8px}.search-wrap input{font-size:16px;padding:15px 16px}.search-wrap button{background:#e5322d;padding:14px 27px;border-radius:10px;font-size:14px}
+.container{max-width:1240px;padding:38px 28px 60px}#homePage>h2{font-size:30px;letter-spacing:-1px;margin:0 0 22px;font-weight:800}
+.category-tabs{justify-content:flex-start;gap:9px;margin:0 0 28px;padding:0 0 12px;border-bottom:1px solid #ededf0;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}.category-tabs button{white-space:nowrap;background:#fff;border:1px solid #e3e3e6;border-radius:9px;padding:11px 16px;font-size:13px;color:#414249}.category-tabs button.active,.category-tabs button:hover{background:#e5322d;border-color:#e5322d;color:#fff}
+.tools{grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.card{border:1px solid #e7e7ea;border-radius:13px;padding:23px 21px 21px;box-shadow:0 2px 9px rgba(20,20,25,.025);min-height:190px}.card:hover{border-color:#e5322d;box-shadow:0 10px 28px rgba(35,30,30,.09);transform:translateY(-2px)}.card:before{width:43px;height:43px;border-radius:11px;margin-bottom:17px;background:#fff0ef;box-shadow:inset 0 0 0 1px #ffe0de}.card[data-category="image"]:before{background:#edf5ff;box-shadow:inset 0 0 0 1px #dceaff}.card[data-category="text"]:before{background:#f4efff;box-shadow:inset 0 0 0 1px #e8ddff}.card[data-category="other"]:before{background:#eaf7ef;box-shadow:inset 0 0 0 1px #d8efdf}.card h3{font-size:17px;font-weight:800;letter-spacing:-.35px;color:#292a30;margin-bottom:8px}.card p{font-size:13px;line-height:1.65;color:#737780;margin-bottom:15px}.card label{font-size:13px}.card[data-coming="true"]{background:#fff;border-style:solid;min-height:150px}.coming-tag{background:#fff1e6;color:#a65319;border-radius:5px;font-size:9px;letter-spacing:.5px;padding:5px 8px}
+button{background:#e5322d;border-radius:9px;padding:11px 17px;font-size:13px}textarea,input,select{border-radius:9px;border-color:#dedfe3;padding:11px 12px}textarea:focus,input:focus,select:focus{border-color:#e5322d;box-shadow:0 0 0 3px rgba(229,50,45,.1)}input[type=range],input[type=checkbox]{accent-color:#e5322d}.result{background:#fafafa;border-color:#ebebed;border-radius:9px}
+.workflow-strip{margin:48px 0 12px;padding:32px 34px;border:0;border-radius:16px;background:#26272d;color:#fff;box-shadow:0 12px 30px rgba(20,20,25,.12)}.workflow-strip h2{font-size:25px;color:#fff;margin-bottom:8px}.workflow-strip p{font-size:14px;color:#d1d1d5}.workflow-strip button{background:#e5322d;padding:13px 22px}.workflow-note{background:#fff8e9}
+footer{background:#25262b;margin-top:30px;padding:48px max(5vw,24px) 25px}footer .footer-cols{max-width:1160px;grid-template-columns:repeat(4,1fr);gap:36px}footer h3{font-size:12px;letter-spacing:1px;color:#fff;margin-bottom:17px}footer a{font-size:13px;color:#c9cbd1;margin:11px 0}footer a:hover{color:#fff}footer p{max-width:1160px;font-size:12px;margin-top:34px}
+.page{border-radius:15px}
+@media(max-width:760px){header{height:auto;position:relative;padding:15px;gap:10px}header h1{font-size:22px}nav{flex-wrap:wrap}.hero{padding:42px 17px 34px}.hero h2{font-size:36px;letter-spacing:-1.5px}.hero p{font-size:15px}.search-wrap{flex-direction:row}.search-wrap button{width:auto}.container{padding:28px 15px 42px}#homePage>h2{font-size:25px}.tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.card{padding:17px 14px;min-height:170px}.card h3{font-size:15px}.card p{font-size:12px}.workflow-strip{padding:24px;align-items:flex-start}footer .footer-cols{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:430px){.tools{grid-template-columns:1fr}.search-wrap{flex-direction:column}.search-wrap button{width:100%}.category-tabs{margin-right:-15px;padding-right:15px}}
+</style>
+
+
+<style id="reference-layout-v2">
+.site-header{height:66px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:22px;padding:0 clamp(22px,6.5vw,100px);border-bottom:1px solid #e9e9eb;background:#fff;position:sticky;top:0;z-index:50}
+.site-header .brand{margin:0;font-size:21px;letter-spacing:-.6px}.site-header .brand a{display:flex;align-items:center;gap:10px;color:#25262b;text-decoration:none}.site-header .brand a:before{content:none}.site-header .brand a:first-letter{color:#e5322d}.main-nav{display:flex;align-items:center;justify-content:center;gap:28px;white-space:nowrap}.main-nav a{font-size:14px;font-weight:500;color:#303137;padding:8px 0}.main-nav a:hover{background:transparent;color:#e5322d}.auth-nav{display:flex;justify-content:flex-end;align-items:center;gap:12px}.auth-nav button{margin:0;font-size:14px;font-weight:500;padding:10px 17px;border-radius:8px}.auth-nav .login-btn{background:transparent;color:#303137}.auth-nav .login-btn:hover{background:#f5f5f6}.auth-nav .signup-btn{background:#e5322d;color:#fff;box-shadow:0 2px 5px #e5322d22}
+.hero{padding:70px 18px 72px;background:#fff;border:0}.hero-copy{max-width:1120px}.hero h2{max-width:1160px;font-size:clamp(38px,4.5vw,60px);line-height:1.04;letter-spacing:-2.5px;font-weight:800;margin:0 auto 18px;color:#242529}.hero h2 span{color:inherit}.hero p{font-size:19px;line-height:1.55;max-width:930px;color:#77797f;margin:0 auto 0}.search-wrap{display:none}.hero-proof{display:none}
+.container{max-width:1280px;padding:48px clamp(22px,6.5vw,100px) 62px;background:#fafbfc}.container #homePage>h2{display:none}.category-tabs{justify-content:center;gap:8px;margin:0 auto 34px;padding:0 0 8px;border:0;overflow:visible;flex-wrap:wrap}.category-tabs button{border:0;background:transparent;border-radius:7px;padding:11px 17px;font-size:14px;font-weight:500;color:#35363b}.category-tabs button.active,.category-tabs button:hover{background:#e5322d;color:white;border-color:#e5322d}.tools{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card{min-height:178px;padding:22px 20px 18px;border:1px solid transparent;border-radius:8px;background:#fff;box-shadow:0 3px 18px rgba(24,32,45,.035);transition:transform .18s,box-shadow .18s}.card:hover{transform:translateY(-3px);border-color:#f1d5d3;box-shadow:0 9px 25px rgba(24,32,45,.09)}.card:before{content:'▤';display:flex;align-items:center;justify-content:flex-start;width:38px;height:38px;margin:0 0 12px;background:transparent!important;box-shadow:none!important;border-radius:0;color:#c94c59;font-size:31px;font-weight:700;line-height:1}.card[data-category="image"]:before{content:'▧';color:#c94c59}.card[data-category="text"]:before{content:'T';color:#c94c59}.card[data-category="other"]:before{content:'◷';color:#c94c59}.card h3{font-size:17px;font-weight:700;margin:0 0 7px;color:#25262b}.card p{font-size:13px;line-height:1.55;color:#77797f;margin:0 0 12px}.card[data-coming="true"]{min-height:178px;border:1px solid transparent;background:#fff}.coming-tag{font-size:9px}.workflow-strip{max-width:100%;margin:38px 0 0}
+@media(max-width:900px){.site-header{grid-template-columns:1fr auto;padding:12px 20px;height:auto}.main-nav{grid-column:1/-1;grid-row:2;gap:15px;flex-wrap:wrap}.auth-nav{grid-column:2;grid-row:1}.tools{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding:52px 18px}.hero h2{font-size:42px}}
+@media(max-width:620px){.site-header{display:flex;flex-wrap:wrap;justify-content:space-between}.main-nav{order:3;width:100%;gap:10px;justify-content:center}.main-nav a{font-size:12px;padding:5px}.auth-nav button{padding:8px 11px}.hero{padding:42px 16px}.hero h2{font-size:34px;letter-spacing:-1.3px}.hero p{font-size:15px}.container{padding:25px 13px 38px}.category-tabs{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto}.tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:16px 13px;min-height:160px}.card h3{font-size:15px}.card p{font-size:12px}}
+@media(max-width:390px){.tools{grid-template-columns:1fr}}
+</style>
+
 </head>
 <body>
-<header>
-<h1><a href="#" onclick="showPage('home');return false;">Free Online Tools - Word, Image &amp; PDF Tools</a></h1>
-<nav aria-label="Main navigation">
-<a href="#" onclick="showPage('home');return false;">Home</a>
-<a href="#" onclick="showPage('about');return false;">About Us</a>
-<a href="#" onclick="showPage('contact');return false;">Contact Us</a>
-</nav>
-</header>
-
-<section class="hero" id="homeHero">
-<h2>Free Online Tools for Everyone</h2>
-<p>Use simple, free online tools for text, images and PDF files.<br>Fast, useful and easy to use on desktop and mobile.</p>
-<div class="search-wrap">
-<input type="search" id="toolSearch" placeholder="Search for a tool, e.g. PDF Merger..." aria-label="Search tools">
-<button type="button" id="searchButton">Search</button>
-</div>
-</section>
-
+<header class="site-header"><h1 class="brand"><a href="#" onclick="showPage('home');return false;">▣ <span>FREE ONLINE TOOLS</span></a></h1><nav class="main-nav" aria-label="Main navigation"><a href="#merge" onclick="document.getElementById('mergeFiles').scrollIntoView({behavior:'smooth'});return false;">Merge PDF</a><a href="#split" onclick="document.getElementById('splitFile').scrollIntoView({behavior:'smooth'});return false;">Split PDF</a><a href="#compress" onclick="document.getElementById('compressButton').scrollIntoView({behavior:'smooth'});return false;">Compress PDF</a><a href="#all-tools" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">All PDF Tools</a></nav><div class="auth-nav"><button class="login-btn" type="button" onclick="showAuthNotice()">Login</button><button class="signup-btn" type="button" onclick="showAuthNotice()">Sign up</button></div></header>
+<section class="hero" id="homeHero"><div class="hero-copy"><h2>Every tool you need to work with <span>PDFs and more</span></h2><p>All your everyday PDF, image and text tools in one place. Free, simple and ready to use.</p><div class="search-wrap"><input aria-label="Search tools" id="toolSearch" placeholder="Search for a tool..." type="search"/><button id="searchButton" type="button">Search</button></div><div class="hero-proof"><span>✓ Free to use</span><span>✓ Simple online tools</span><span>✓ No sign-up required</span></div></section>
 <main class="container">
-<section id="homePage">
-<h2>Our Free Online Tools</h2>
-<p>Choose a free tool below to complete your task directly in your browser.</p>
-<div class="tools" id="toolsGrid">
-
-<section class="card" data-tool="word counter count words characters text writing sentences paragraphs">
-<h3>Word Counter</h3>
-<p>Free online word counter to count words and characters in text instantly. Useful for checking essays, articles, assignments, website content and social media posts.</p>
-<textarea id="textInput" placeholder="Type or paste your text here..." aria-label="Text to count"></textarea>
-<div class="result" id="wordResult" aria-live="polite">Words: 0 | Characters: 0</div>
-</section>
-
-<section class="card" data-tool="age calculator date birth years months days">
-<h3>Age Calculator</h3>
-<p>Free online age calculator to work out your age in years, months and days using your date of birth. Enter your birth date to get your current age instantly.</p>
-<label for="birthDate">Date of birth:</label>
-<input type="date" id="birthDate">
-<button type="button" onclick="calculateAge()">Calculate Age</button>
-<div class="result" id="ageResult" aria-live="polite"></div>
-</section>
-
-<section class="card" data-tool="image compressor compress reduce image file size jpg jpeg png webp">
-<h3>Image Compressor</h3>
-<p>Free online image compressor to reduce image file size while keeping useful visual quality. Compress images for websites, email and sharing. Files are processed in your browser.</p>
-<label for="imageFile">Choose an image:</label>
-<input type="file" id="imageFile" accept="image/*">
-<label for="imageQuality">Image quality: <span id="qualityValue">75%</span></label>
-<input type="range" id="imageQuality" min="10" max="100" value="75">
-<button type="button" id="compressButton">Compress Image</button>
-<div class="result" id="compressResult" aria-live="polite"></div>
-<img id="imagePreview" class="preview" alt="Compressed image preview" hidden>
-<a id="downloadImage" class="download-link" hidden>Download Compressed Image</a>
-<p class="note">Images are processed in your browser, not uploaded to our server. Compression may reduce image quality.</p>
-</section>
-
-<section class="card" data-tool="image resizer resize dimensions pixels photo picture width height">
-<h3>Image Resizer</h3>
-<p>Free online image resizer to change photo width and height in pixels. Resize images for websites, social media, profiles and other digital uses, with an option to keep the original proportions.</p>
-<label for="resizeFile">Choose an image:</label>
-<input type="file" id="resizeFile" accept="image/*">
-<label for="resizeWidth">Width in pixels:</label>
-<input type="number" id="resizeWidth" min="1" max="10000" placeholder="Example: 1280">
-<label for="resizeHeight">Height in pixels:</label>
-<input type="number" id="resizeHeight" min="1" max="10000" placeholder="Example: 720">
-<label><input type="checkbox" id="keepRatio" checked> Keep original aspect ratio</label>
-<button type="button" id="resizeButton">Resize Image</button>
-<div class="result" id="resizeResult" aria-live="polite"></div>
-<img id="resizePreview" class="preview" alt="Resized image preview" hidden>
-<a id="resizeDownload" class="download-link" hidden>Download Resized Image</a>
-<p class="note">Enlarging a small image cannot restore details that were not in the original. Resizing may affect sharpness.</p>
-</section>
-
-<section class="card" data-tool="jpg jpeg png converter convert image format">
-<h3>JPG to PNG Converter</h3>
-<p>Free JPG to PNG converter that changes JPG or JPEG images into PNG format. Select an image, convert it in your browser and download the PNG file.</p>
-<label for="convertFile">Choose an image:</label>
-<input type="file" id="convertFile" accept="image/*">
-<button type="button" id="convertButton">Convert to PNG</button>
-<div class="result" id="convertResult" aria-live="polite"></div>
-<img id="convertPreview" class="preview" alt="Converted PNG preview" hidden>
-<a id="convertDownload" class="download-link" hidden>Download PNG Image</a>
-<p class="note">Conversion takes place in your browser. PNG files may be larger than JPG files.</p>
-</section>
-
-<section class="card" data-tool="pdf merger merge combine join multiple pdf files">
+<section id="homePage"><h2>All PDF Tools</h2><div aria-label="Tool categories" class="category-tabs" id="categoryTabs" role="group"><button class="active" data-filter="all" type="button">All</button><button class="" data-filter="pdfall" type="button">All PDF Tools</button><button class="" data-filter="convert" type="button">Convert PDF</button><button class="" data-filter="compress" type="button">Compress PDF</button><button class="" data-filter="organize" type="button">Organize PDF</button><button class="" data-filter="edit" type="button">Edit PDF</button><button class="" data-filter="security" type="button">PDF Security</button><button class="" data-filter="intelligence" type="button">PDF Intelligence</button><button class="" data-filter="image" type="button">Image Tools</button><button class="" data-filter="other" type="button">Text &amp; Other</button><button class="" data-filter="workflows" type="button">All Workflows</button></div><div class="tools" id="toolsGrid"><section class="card" data-category="organize" data-search="pdf merger pdf merger merge combine join multiple pdf files" data-tool="pdf merger merge combine join multiple pdf files">
 <h3>PDF Merger</h3>
 <p>Free online PDF merger to combine two or more PDF files into one document. Select your PDF files, merge them in the browser and download the combined PDF.</p>
 <label for="mergeFiles">Select two or more PDF files:</label>
-<input type="file" id="mergeFiles" accept="application/pdf,.pdf" multiple>
-<button type="button" id="mergeButton">Merge PDF Files</button>
-<div class="result" id="mergeResult" aria-live="polite"></div>
-<a id="mergeDownload" class="download-link" hidden>Download Merged PDF</a>
-</section>
-
-<section class="card" data-tool="pdf splitter split extract pages selected page numbers pdf">
+<input accept="application/pdf,.pdf" id="mergeFiles" multiple="" type="file"/>
+<button id="mergeButton" type="button">Merge PDF Files</button>
+<div aria-live="polite" class="result" id="mergeResult"></div>
+<a class="download-link" hidden="" id="mergeDownload">Download Merged PDF</a>
+</section><section class="card" data-category="organize" data-search="pdf splitter pdf splitter split extract pages selected page numbers pdf" data-tool="pdf splitter split extract pages selected page numbers pdf">
 <h3>PDF Splitter</h3>
 <p>Free online PDF splitter to extract selected pages from a PDF document. Enter individual page numbers or page ranges, create a new PDF and download the extracted pages.</p>
 <label for="splitFile">Choose a PDF file:</label>
-<input type="file" id="splitFile" accept="application/pdf,.pdf">
+<input accept="application/pdf,.pdf" id="splitFile" type="file"/>
 <label for="splitPages">Pages to extract:</label>
-<input type="text" id="splitPages" placeholder="Example: 1,3,5-7">
+<input id="splitPages" placeholder="Example: 1,3,5-7" type="text"/>
 <p class="note">Enter page numbers separated by commas. Use a hyphen for a range.</p>
-<button type="button" id="splitButton">Extract PDF Pages</button>
-<div class="result" id="splitResult" aria-live="polite"></div>
-<a id="splitDownload" class="download-link" hidden>Download Extracted PDF</a>
-</section>
-
-<section class="card" data-tool="pdf page rotator rotate pages pdf clockwise">
+<button id="splitButton" type="button">Extract PDF Pages</button>
+<div aria-live="polite" class="result" id="splitResult"></div>
+<a class="download-link" hidden="" id="splitDownload">Download Extracted PDF</a>
+</section><section class="card" data-category="organize" data-search="pdf page rotator pdf page rotator rotate pages pdf clockwise" data-tool="pdf page rotator rotate pages pdf clockwise">
 <h3>PDF Page Rotator</h3>
 <p>Free online PDF page rotator to turn PDF pages clockwise by 90 degrees. Select a PDF file, rotate its pages in your browser and download the updated document.</p>
 <label for="rotateFile">Choose a PDF file:</label>
-<input type="file" id="rotateFile" accept="application/pdf,.pdf">
-<button type="button" id="rotateButton">Rotate PDF Pages</button>
-<div class="result" id="rotateResult" aria-live="polite"></div>
-<a id="rotateDownload" class="download-link" hidden>Download Rotated PDF</a>
+<input accept="application/pdf,.pdf" id="rotateFile" type="file"/>
+<button id="rotateButton" type="button">Rotate PDF Pages</button>
+<div aria-live="polite" class="result" id="rotateResult"></div>
+<a class="download-link" hidden="" id="rotateDownload">Download Rotated PDF</a>
 <p class="note">This tool rotates every page clockwise by 90 degrees.</p>
-</section>
-</div>
-<p class="empty-message" id="noResults">No tools found. Try another search term.</p>
-</section>
-
+</section><section class="card" data-category="image" data-search="image background remover background remover remove photo picture background replace change new background transparent png" data-tool="background remover remove photo picture background replace change new background transparent png">
+<h3>Image Background Remover</h3>
+<p>Remove the background from a photo, then keep it transparent or place a new colour or picture behind your subject.</p>
+<label for="bgRemoveFile">Choose your photo:</label>
+<input accept="image/*" id="bgRemoveFile" type="file"/>
+<button id="removeBgButton" type="button">Remove Background</button>
+<div aria-live="polite" class="result" id="bgRemoveResult">Choose a clear photo to begin. Processing runs in your browser.</div>
+<label for="newBgColor">Choose a new background colour (optional):</label>
+<input id="newBgColor" type="color" value="#ffffff"/>
+<label for="newBgFile">Or choose a new background picture (optional):</label>
+<input accept="image/*" id="newBgFile" type="file"/>
+<button disabled="" id="applyBgButton" type="button">Apply New Background</button>
+<img alt="Image with background removed or replaced" class="preview" hidden="" id="bgResultPreview"/>
+<a class="download-link" hidden="" id="bgResultDownload">Download PNG Image</a>
+<p class="note">The first use may take a little time to load the AI model and needs an internet connection. Your selected photo is processed in your browser and is not uploaded to our website. Transparent output is saved as PNG.</p>
+</section><section class="card" data-category="image" data-search="image compressor image compressor compress reduce image file size jpg jpeg png webp" data-tool="image compressor compress reduce image file size jpg jpeg png webp">
+<h3>Image Compressor</h3>
+<p>Free online image compressor to reduce image file size while keeping useful visual quality. Compress images for websites, email and sharing. Files are processed in your browser.</p>
+<label for="imageFile">Choose an image:</label>
+<input accept="image/*" id="imageFile" type="file"/>
+<label for="imageQuality">Image quality: <span id="qualityValue">75%</span></label>
+<input id="imageQuality" max="100" min="10" type="range" value="75"/>
+<button id="compressButton" type="button">Compress Image</button>
+<div aria-live="polite" class="result" id="compressResult"></div>
+<img alt="Compressed image preview" class="preview" hidden="" id="imagePreview"/>
+<a class="download-link" hidden="" id="downloadImage">Download Compressed Image</a>
+<p class="note">Images are processed in your browser, not uploaded to our server. Compression may reduce image quality.</p>
+</section><section class="card" data-category="image" data-search="image resizer image resizer resize dimensions pixels photo picture width height" data-tool="image resizer resize dimensions pixels photo picture width height">
+<h3>Image Resizer</h3>
+<p>Free online image resizer to change photo width and height in pixels. Resize images for websites, social media, profiles and other digital uses, with an option to keep the original proportions.</p>
+<label for="resizeFile">Choose an image:</label>
+<input accept="image/*" id="resizeFile" type="file"/>
+<label for="resizeWidth">Width in pixels:</label>
+<input id="resizeWidth" max="10000" min="1" placeholder="Example: 1280" type="number"/>
+<label for="resizeHeight">Height in pixels:</label>
+<input id="resizeHeight" max="10000" min="1" placeholder="Example: 720" type="number"/>
+<label><input checked="" id="keepRatio" type="checkbox"/> Keep original aspect ratio</label>
+<button id="resizeButton" type="button">Resize Image</button>
+<div aria-live="polite" class="result" id="resizeResult"></div>
+<img alt="Resized image preview" class="preview" hidden="" id="resizePreview"/>
+<a class="download-link" hidden="" id="resizeDownload">Download Resized Image</a>
+<p class="note">Enlarging a small image cannot restore details that were not in the original. Resizing may affect sharpness.</p>
+</section><section class="card" data-category="image" data-search="jpg to png converter jpg jpeg png converter convert image format" data-tool="jpg jpeg png converter convert image format">
+<h3>JPG to PNG Converter</h3>
+<p>Free JPG to PNG converter that changes JPG or JPEG images into PNG format. Select an image, convert it in your browser and download the PNG file.</p>
+<label for="convertFile">Choose an image:</label>
+<input accept="image/*" id="convertFile" type="file"/>
+<button id="convertButton" type="button">Convert to PNG</button>
+<div aria-live="polite" class="result" id="convertResult"></div>
+<img alt="Converted PNG preview" class="preview" hidden="" id="convertPreview"/>
+<a class="download-link" hidden="" id="convertDownload">Download PNG Image</a>
+<p class="note">Conversion takes place in your browser. PNG files may be larger than JPG files.</p>
+</section><section class="card" data-category="text" data-search="word counter word counter count words characters text writing sentences paragraphs" data-tool="word counter count words characters text writing sentences paragraphs">
+<h3>Word Counter</h3>
+<p>Free online word counter to count words and characters in text instantly. Useful for checking essays, articles, assignments, website content and social media posts.</p>
+<textarea aria-label="Text to count" id="textInput" placeholder="Type or paste your text here..."></textarea>
+<div aria-live="polite" class="result" id="wordResult">Words: 0 | Characters: 0</div>
+</section><section class="card" data-category="other" data-search="age calculator age calculator date birth years months days" data-tool="age calculator date birth years months days">
+<h3>Age Calculator</h3>
+<p>Free online age calculator to work out your age in years, months and days using your date of birth. Enter your birth date to get your current age instantly.</p>
+<label for="birthDate">Date of birth:</label>
+<input id="birthDate" type="date"/>
+<button onclick="calculateAge()" type="button">Calculate Age</button>
+<div aria-live="polite" class="result" id="ageResult"></div>
+</section><section class="card" data-category="convert" data-coming="true" data-search="jpg to pdf convert jpg images into a pdf document."><span class="coming-tag">COMING SOON</span><h3>JPG to PDF</h3><p>Convert JPG images into a PDF document.</p></section><section class="card" data-category="convert" data-coming="true" data-search="pdf to jpg export pdf pages as jpg images."><span class="coming-tag">COMING SOON</span><h3>PDF to JPG</h3><p>Export PDF pages as JPG images.</p></section><section class="card" data-category="convert" data-coming="true" data-search="pdf to word convert pdf documents into editable word files."><span class="coming-tag">COMING SOON</span><h3>PDF to Word</h3><p>Convert PDF documents into editable Word files.</p></section><section class="card" data-category="convert" data-coming="true" data-search="word to pdf create pdf files from word documents."><span class="coming-tag">COMING SOON</span><h3>Word to PDF</h3><p>Create PDF files from Word documents.</p></section><section class="card" data-category="convert" data-coming="true" data-search="powerpoint to pdf convert presentations into pdf files."><span class="coming-tag">COMING SOON</span><h3>PowerPoint to PDF</h3><p>Convert presentations into PDF files.</p></section><section class="card" data-category="convert" data-coming="true" data-search="excel to pdf convert spreadsheets into pdf files."><span class="coming-tag">COMING SOON</span><h3>Excel to PDF</h3><p>Convert spreadsheets into PDF files.</p></section><section class="card" data-category="convert" data-coming="true" data-search="html to pdf save web pages as pdf documents."><span class="coming-tag">COMING SOON</span><h3>HTML to PDF</h3><p>Save web pages as PDF documents.</p></section><section class="card" data-category="convert" data-coming="true" data-search="pdf to excel extract pdf tables into spreadsheets."><span class="coming-tag">COMING SOON</span><h3>PDF to Excel</h3><p>Extract PDF tables into spreadsheets.</p></section><section class="card" data-category="compress" data-coming="true" data-search="compress pdf reduce the file size of a pdf document."><span class="coming-tag">COMING SOON</span><h3>Compress PDF</h3><p>Reduce the file size of a PDF document.</p></section><section class="card" data-category="compress" data-coming="true" data-search="repair pdf try to repair a damaged pdf file."><span class="coming-tag">COMING SOON</span><h3>Repair PDF</h3><p>Try to repair a damaged PDF file.</p></section><section class="card" data-category="compress" data-coming="true" data-search="ocr pdf recognize text in scanned pdf documents."><span class="coming-tag">COMING SOON</span><h3>OCR PDF</h3><p>Recognize text in scanned PDF documents.</p></section><section class="card" data-category="organize" data-coming="true" data-search="organize pdf reorder, delete and arrange pdf pages."><span class="coming-tag">COMING SOON</span><h3>Organize PDF</h3><p>Reorder, delete and arrange PDF pages.</p></section><section class="card" data-category="organize" data-coming="true" data-search="extract pdf pages save selected pages into a new pdf."><span class="coming-tag">COMING SOON</span><h3>Extract PDF Pages</h3><p>Save selected pages into a new PDF.</p></section><section class="card" data-category="edit" data-coming="true" data-search="edit pdf add text and annotations to pdf pages."><span class="coming-tag">COMING SOON</span><h3>Edit PDF</h3><p>Add text and annotations to PDF pages.</p></section><section class="card" data-category="edit" data-coming="true" data-search="watermark pdf add a text or image watermark."><span class="coming-tag">COMING SOON</span><h3>Watermark PDF</h3><p>Add a text or image watermark.</p></section><section class="card" data-category="edit" data-coming="true" data-search="page numbers add page numbers to a pdf."><span class="coming-tag">COMING SOON</span><h3>Page Numbers</h3><p>Add page numbers to a PDF.</p></section><section class="card" data-category="edit" data-coming="true" data-search="crop pdf crop pdf page margins."><span class="coming-tag">COMING SOON</span><h3>Crop PDF</h3><p>Crop PDF page margins.</p></section><section class="card" data-category="edit" data-coming="true" data-search="sign pdf add a signature to a pdf document."><span class="coming-tag">COMING SOON</span><h3>Sign PDF</h3><p>Add a signature to a PDF document.</p></section><section class="card" data-category="security" data-coming="true" data-search="protect pdf protect a pdf with a password."><span class="coming-tag">COMING SOON</span><h3>Protect PDF</h3><p>Protect a PDF with a password.</p></section><section class="card" data-category="security" data-coming="true" data-search="unlock pdf remove supported pdf restrictions."><span class="coming-tag">COMING SOON</span><h3>Unlock PDF</h3><p>Remove supported PDF restrictions.</p></section><section class="card" data-category="security" data-coming="true" data-search="redact pdf hide sensitive content in a pdf."><span class="coming-tag">COMING SOON</span><h3>Redact PDF</h3><p>Hide sensitive content in a PDF.</p></section><section class="card" data-category="intelligence" data-coming="true" data-search="ai summarizer create a short summary of a pdf."><span class="coming-tag">COMING SOON</span><h3>AI Summarizer</h3><p>Create a short summary of a PDF.</p></section><section class="card" data-category="intelligence" data-coming="true" data-search="translate pdf translate document text into another language."><span class="coming-tag">COMING SOON</span><h3>Translate PDF</h3><p>Translate document text into another language.</p></section><section class="card" data-category="intelligence" data-coming="true" data-search="pdf forms work with interactive pdf forms."><span class="coming-tag">COMING SOON</span><h3>PDF Forms</h3><p>Work with interactive PDF forms.</p></section><section class="card" data-category="intelligence" data-coming="true" data-search="pdf to markdown extract document content as markdown."><span class="coming-tag">COMING SOON</span><h3>PDF to Markdown</h3><p>Extract document content as Markdown.</p></section></div><p class="empty-message" id="noResults">No tools found. Try another search term.</p><section class="workflow-strip"><div><h2>Create a workflow</h2><p>Combine multiple document tasks into one simple process. Workflow builder is planned.</p></div><button id="workflowButton" type="button">Create workflow</button></section><div class="workflow-note" id="workflowNote">The workflow builder is not active yet. We will add it after the core tools are ready.</div></section>
 <section class="page" id="aboutPage">
 <h2>About Us</h2>
 <p>Welcome to Free Online Tools. Our goal is to make everyday digital tasks easier by providing simple, useful and free browser-based tools.</p>
-<p>Our website includes tools for counting words, calculating age, compressing and resizing images, converting images to PNG, and working with PDF files.</p>
+<p>Our website includes tools for counting words, calculating age, compressing and resizing images, removing or replacing image backgrounds, converting images to PNG, and working with PDF files.</p>
 <p>We aim to keep our tools easy to use and accessible on desktop and mobile devices. Whenever possible, files are processed directly in your browser rather than uploaded to our servers.</p>
 <p>Thank you for visiting Free Online Tools.</p>
 </section>
-
 <section class="page" id="contactPage">
 <h2>Contact Us</h2>
 <p>Have a question, suggestion, or found a problem with one of our tools? We would be happy to hear from you.</p>
 <p>Email us at: <a href="mailto:lahorelahore081@gmail.com">lahorelahore081@gmail.com</a></p>
 <p>When contacting us about a problem, please mention the tool name and describe what happened. Please do not send passwords or other sensitive information.</p>
 </section>
-
 <section class="page" id="privacyPage">
 <h2>Privacy Policy</h2>
 <p><strong>Last updated: December 16, 2026</strong></p>
@@ -202,7 +180,6 @@ footer a{color:white;margin:0 9px;text-decoration:none}
 <p>We may update this policy when our website or services change. If you have questions about this policy, contact <a href="mailto:lahorelahore081@gmail.com">lahorelahore081@gmail.com</a>.</p>
 <p>This policy is a general website notice and should be reviewed and adjusted to match the services, analytics, cookies, and advertising actually used on the site.</p>
 </section>
-
 <section class="page" id="termsPage">
 <h2>Terms &amp; Conditions</h2>
 <p><strong>Last updated: December 16, 2026</strong></p>
@@ -221,21 +198,10 @@ footer a{color:white;margin:0 9px;text-decoration:none}
 <p>For questions about these terms, email <a href="mailto:lahorelahore081@gmail.com">lahorelahore081@gmail.com</a>.</p>
 </section>
 </main>
-
-<footer>
-<p>© 2026 Free Online Tools. All rights reserved.</p>
-<p>Free tools for everyday digital tasks.</p>
-<p>
-<a href="#" onclick="showPage('home');return false;">Home</a> |
-<a href="#" onclick="showPage('about');return false;">About Us</a> |
-<a href="#" onclick="showPage('contact');return false;">Contact Us</a> |
-<a href="#" onclick="showPage('privacy');return false;">Privacy Policy</a> |
-<a href="#" onclick="showPage('terms');return false;">Terms &amp; Conditions</a>
-</p>
-</footer>
-
+<footer><div class="footer-cols"><div><h3>PRODUCT</h3><a href="#" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">All PDF Tools</a><a href="#" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">Convert PDF</a><a href="#" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">Image Tools</a><a href="#" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">Text &amp; Other</a></div><div><h3>RESOURCES</h3><a href="#" onclick="showPage('about');return false;">About Us</a><a href="#" onclick="showPage('contact');return false;">Contact Us</a><a href="#" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">All Workflows</a></div><div><h3>LEGAL</h3><a href="#" onclick="showPage('privacy');return false;">Privacy Policy</a><a href="#" onclick="showPage('terms');return false;">Terms &amp; Conditions</a></div></div><p>© 2026 Free Online Tools. Free tools for everyday digital tasks.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
 <script>
+function showAuthNotice(){alert('User accounts are not enabled yet. All currently available tools can be used without signing up.');}
 const $ = id => document.getElementById(id);
 
 function showPage(name){
@@ -249,23 +215,26 @@ function showPage(name){
  }
  window.scrollTo({top:0,behavior:'smooth'});
 }
-function runSearch(){
- const query=$('toolSearch').value.trim().toLowerCase();
- let visible=0;
+let activeFilter='all';
+function filterCards(){
+ const query=$('toolSearch').value.trim().toLowerCase();let visible=0;
  document.querySelectorAll('#toolsGrid .card').forEach(card=>{
-  const match=!query||(card.innerText+' '+card.dataset.tool).toLowerCase().includes(query);
-  card.style.display=match?'block':'none';
-  if(match)visible++;
+  const cat=card.dataset.category||'pdf';
+  let matchFilter=activeFilter==='all'||(activeFilter==='pdfall'&&['pdf','organize','convert','compress','edit','security','intelligence'].includes(cat))||(activeFilter==='workflows'&&card.dataset.coming==='true'&&cat==='intelligence')||cat===activeFilter;
+  const matchText=!query||(card.innerText+' '+(card.dataset.search||'')).toLowerCase().includes(query);
+  const show=matchFilter&&matchText;card.hidden=!show;if(show)visible++;
  });
  $('noResults').style.display=visible?'none':'block';
- $('homePage').style.display='block';
- $('homeHero').style.display='block';
- document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
- $('toolsGrid').scrollIntoView({behavior:'smooth',block:'start'});
 }
+document.querySelectorAll('#categoryTabs button').forEach(button=>button.addEventListener('click',()=>{
+ activeFilter=button.dataset.filter;document.querySelectorAll('#categoryTabs button').forEach(b=>b.classList.toggle('active',b===button));
+ $('homePage').querySelector('h2').textContent=button.textContent==='All'?'All Tools':button.textContent;filterCards();
+}));
+function runSearch(){activeFilter='all';document.querySelectorAll('#categoryTabs button').forEach(b=>b.classList.toggle('active',b.dataset.filter==='all'));filterCards();$('toolsGrid').scrollIntoView({behavior:'smooth',block:'start'});}
 $('searchButton').addEventListener('click',runSearch);
 $('toolSearch').addEventListener('keydown',e=>{if(e.key==='Enter')runSearch();});
-$('toolSearch').addEventListener('input',()=>{if(!$('toolSearch').value.trim()){document.querySelectorAll('#toolsGrid .card').forEach(c=>c.style.display='block');$('noResults').style.display='none';}});
+$('toolSearch').addEventListener('input',filterCards);
+$('workflowButton').addEventListener('click',()=>{$('workflowNote').style.display='block';});
 const formatSize=bytes=>bytes<1024?bytes+' bytes':bytes<1048576?(bytes/1024).toFixed(2)+' KB':(bytes/1048576).toFixed(2)+' MB';
 function loadImage(file){return new Promise((resolve,reject)=>{const url=URL.createObjectURL(file);const img=new Image();img.onload=()=>resolve({img,url});img.onerror=()=>{URL.revokeObjectURL(url);reject(new Error('Could not read image.'));};img.src=url;});}
 function makeDownload(blob,link,name){link.href=URL.createObjectURL(blob);link.download=name;link.hidden=false;}
@@ -276,6 +245,56 @@ $('imageQuality').addEventListener('input',()=>$('qualityValue').textContent=$('
 $('compressButton').addEventListener('click',async()=>{const file=$('imageFile').files[0],result=$('compressResult');if(!file){result.textContent='Please choose an image first.';return;}if(!file.type.startsWith('image/')){result.textContent='Please select a valid image.';return;}const button=$('compressButton');button.disabled=true;result.textContent='Compressing image...';try{const {img,url}=await loadImage(file);const canvas=document.createElement('canvas');canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;const ctx=canvas.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0);URL.revokeObjectURL(url);const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/webp',Number($('imageQuality').value)/100));if(!blob)throw new Error('Compression failed.');if(compressedUrl)URL.revokeObjectURL(compressedUrl);compressedUrl=URL.createObjectURL(blob);$('imagePreview').src=compressedUrl;$('imagePreview').hidden=false;const reduction=Math.max(0,(1-blob.size/file.size)*100);result.textContent='Original: '+formatSize(file.size)+' | Compressed: '+formatSize(blob.size)+' | Size reduction: '+reduction.toFixed(1)+'%';$('downloadImage').href=compressedUrl;$('downloadImage').download=file.name.replace(/\.[^.]+$/,'')+'-compressed.webp';$('downloadImage').hidden=false;}catch(e){result.textContent='Sorry, compression failed. Please try another image.';}finally{button.disabled=false;}});
 $('resizeButton').addEventListener('click',async()=>{const file=$('resizeFile').files[0],result=$('resizeResult');let width=Number($('resizeWidth').value),height=Number($('resizeHeight').value);if(!file){result.textContent='Please choose an image first.';return;}if(!width&&!height){result.textContent='Please enter a width or height.';return;}if(width<1||height<0||width>10000||height>10000){result.textContent='Enter dimensions between 1 and 10000 pixels.';return;}const button=$('resizeButton');button.disabled=true;result.textContent='Resizing image...';try{const {img,url}=await loadImage(file);if($('keepRatio').checked){if(width&&height){const ratio=img.naturalWidth/img.naturalHeight;if(width/height>ratio)width=Math.round(height*ratio);else height=Math.round(width/ratio);}else if(width)height=Math.round(width*img.naturalHeight/img.naturalWidth);else width=Math.round(height*img.naturalWidth/img.naturalHeight);}else{if(!width)width=img.naturalWidth;if(!height)height=img.naturalHeight;}if(width<1||height<1||width>10000||height>10000)throw new Error('Dimensions out of range.');const canvas=document.createElement('canvas');canvas.width=width;canvas.height=height;canvas.getContext('2d').drawImage(img,0,0,width,height);URL.revokeObjectURL(url);const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw new Error('Could not resize image.');$('resizePreview').src=URL.createObjectURL(blob);$('resizePreview').hidden=false;makeDownload(blob,$('resizeDownload'),file.name.replace(/\.[^.]+$/,'')+'-resized.png');result.textContent='New dimensions: '+width+' × '+height+' pixels. File size: '+formatSize(blob.size);}catch(e){result.textContent=e.message||'Resizing failed.';}finally{button.disabled=false;}});
 $('convertButton').addEventListener('click',async()=>{const file=$('convertFile').files[0],result=$('convertResult');if(!file){result.textContent='Please choose an image first.';return;}if(!file.type.startsWith('image/')){result.textContent='Please select a valid image.';return;}const button=$('convertButton');button.disabled=true;result.textContent='Converting image...';try{const {img,url}=await loadImage(file);const canvas=document.createElement('canvas');canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;canvas.getContext('2d').drawImage(img,0,0);URL.revokeObjectURL(url);const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw new Error('Conversion failed.');$('convertPreview').src=URL.createObjectURL(blob);$('convertPreview').hidden=false;makeDownload(blob,$('convertDownload'),file.name.replace(/\.[^.]+$/,'')+'.png');result.textContent='Conversion successful. PNG size: '+formatSize(blob.size);}catch(e){result.textContent=e.message||'Conversion failed.';}finally{button.disabled=false;}});
+let removedBackgroundBlob=null;
+let bgOutputUrl=null;
+let bgModelLoader=null;
+async function getBackgroundRemover(){
+ if(!bgModelLoader){
+  bgModelLoader=import('https://esm.sh/@imgly/background-removal@1.5.5').then(mod=>mod.removeBackground).catch(err=>{bgModelLoader=null;throw err;});
+ }
+ return bgModelLoader;
+}
+$('removeBgButton').addEventListener('click',async()=>{
+ const file=$('bgRemoveFile').files[0],result=$('bgRemoveResult'),button=$('removeBgButton');
+ if(!file){result.textContent='Please choose a photo first.';return;}
+ if(!file.type.startsWith('image/')){result.textContent='Please select a valid image file.';return;}
+ button.disabled=true;$('applyBgButton').disabled=true;$('bgResultDownload').hidden=true;
+ result.textContent='Loading the AI background remover and processing your photo. The first use can take a few minutes...';
+ try{
+  const removeBackground=await getBackgroundRemover();
+  removedBackgroundBlob=await removeBackground(file,{output:{format:'image/png'}});
+  if(bgOutputUrl)URL.revokeObjectURL(bgOutputUrl);
+  bgOutputUrl=URL.createObjectURL(removedBackgroundBlob);
+  $('bgResultPreview').src=bgOutputUrl;$('bgResultPreview').hidden=false;
+  $('applyBgButton').disabled=false;
+  result.textContent='Background removed successfully. The preview has a transparent background. You can now add a colour or another picture.';
+ }catch(e){
+  console.error(e);
+  result.textContent='Background removal could not finish. Please check your internet connection, refresh the page and try a JPG or PNG photo. Some browsers or devices may not support this AI model.';
+ }finally{button.disabled=false;}
+});
+$('applyBgButton').addEventListener('click',async()=>{
+ const result=$('bgRemoveResult'),button=$('applyBgButton');
+ if(!removedBackgroundBlob){result.textContent='Please remove the original background first.';return;}
+ const bgFile=$('newBgFile').files[0];button.disabled=true;result.textContent='Applying the new background...';
+ try{
+  const subject=await loadImage(removedBackgroundBlob);
+  const canvas=document.createElement('canvas');canvas.width=subject.img.naturalWidth;canvas.height=subject.img.naturalHeight;
+  const ctx=canvas.getContext('2d');
+  if(bgFile){const bg=await loadImage(bgFile);ctx.drawImage(bg.img,0,0,canvas.width,canvas.height);URL.revokeObjectURL(bg.url);}
+  else{ctx.fillStyle=$('newBgColor').value||'#ffffff';ctx.fillRect(0,0,canvas.width,canvas.height);}
+  ctx.drawImage(subject.img,0,0,canvas.width,canvas.height);URL.revokeObjectURL(subject.url);
+  const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+  if(!blob)throw new Error('Could not create the final image.');
+  if(bgOutputUrl)URL.revokeObjectURL(bgOutputUrl);bgOutputUrl=URL.createObjectURL(blob);
+  $('bgResultPreview').src=bgOutputUrl;$('bgResultPreview').hidden=false;
+  $('bgResultDownload').href=bgOutputUrl;$('bgResultDownload').download='background-replaced.png';$('bgResultDownload').hidden=false;
+  result.textContent='New background applied successfully. Your PNG image is ready to download.';
+ }catch(e){console.error(e);result.textContent='Could not apply the new background. Please try another image.';}
+ finally{button.disabled=false;}
+});
+$('newBgFile').addEventListener('change',()=>{if($('newBgFile').files[0])$('bgRemoveResult').textContent='New background picture selected. Click “Apply New Background” after removing the original background.';});
+
 function pdfReady(){if(!window.PDFLib)throw new Error('PDF library could not load. Please refresh the page and try again.');}
 function checkPdf(file){if(!file||file.type!=='application/pdf'&&!file.name.toLowerCase().endsWith('.pdf'))throw new Error('Please select a valid PDF file.');}
 function pdfDownload(bytes,link,name){makeDownload(new Blob([bytes],{type:'application/pdf'}),link,name);}
@@ -283,5 +302,4 @@ $('mergeButton').addEventListener('click',async()=>{const files=Array.from($('me
 $('splitButton').addEventListener('click',async()=>{const file=$('splitFile').files[0],result=$('splitResult'),button=$('splitButton');if(!file){result.textContent='Please choose a PDF file.';return;}const input=$('splitPages').value.trim();if(!input){result.textContent='Please enter the page numbers to extract.';return;}button.disabled=true;result.textContent='Extracting pages...';try{pdfReady();checkPdf(file);const source=await PDFLib.PDFDocument.load(await file.arrayBuffer()),total=source.getPageCount(),selected=new Set();for(const part of input.split(',')){const item=part.trim();if(/^\d+$/.test(item))selected.add(Number(item)-1);else if(/^\d+\s*-\s*\d+$/.test(item)){const [start,end]=item.split('-').map(Number);if(start>end)throw new Error('Page range must be in ascending order.');for(let i=start;i<=end;i++)selected.add(i-1);}else throw new Error('Invalid page format. Example: 1,3,5-7');}const indices=Array.from(selected).sort((a,b)=>a-b);if(!indices.length||indices.some(i=>i<0||i>=total))throw new Error('Page numbers must be between 1 and '+total+'.');const output=await PDFLib.PDFDocument.create(),pages=await output.copyPages(source,indices);pages.forEach(page=>output.addPage(page));pdfDownload(await output.save(),$('splitDownload'),'extracted-pages.pdf');result.textContent='Successfully extracted '+indices.length+' page(s) from '+total+'.';}catch(e){result.textContent=e.message||'Could not split PDF.';}finally{button.disabled=false;}});
 $('rotateButton').addEventListener('click',async()=>{const file=$('rotateFile').files[0],result=$('rotateResult'),button=$('rotateButton');if(!file){result.textContent='Please choose a PDF file.';return;}button.disabled=true;result.textContent='Rotating PDF pages...';try{pdfReady();checkPdf(file);const doc=await PDFLib.PDFDocument.load(await file.arrayBuffer());doc.getPages().forEach(page=>page.setRotation(PDFLib.degrees((page.getRotation().angle+90)%360)));pdfDownload(await doc.save(),$('rotateDownload'),'rotated-document.pdf');result.textContent='Successfully rotated '+doc.getPageCount()+' PDF pages clockwise.';}catch(e){result.textContent=e.message||'Could not rotate PDF.';}finally{button.disabled=false;}});
 </script>
-</body>
-</html>
+</body></html>
