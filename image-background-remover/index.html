@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Image Background Remover Online | Free Online Tools</title>
+<meta name="description" content="Remove image backgrounds online for free with our AI background remover. Upload a photo, remove its background and download a transparent PNG image.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://free-online-tools-auq.pages.dev/image-background-remover/">
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7fb;color:#202938;font-family:Arial,sans-serif;line-height:1.7}
+header{background:#fff;padding:18px 6%;border-bottom:1px solid #e5e7eb}
+header a{color:#2457d6;text-decoration:none;font-weight:bold}
+main{max-width:900px;margin:35px auto;padding:20px}
+.card,article{background:#fff;padding:28px;border-radius:14px;margin-bottom:22px;box-shadow:0 4px 18px rgba(0,0,0,.05)}
+h1{font-size:34px;line-height:1.3}
+.upload{display:block;width:100%;padding:25px;margin:18px 0;border:2px dashed #9ca3af;border-radius:10px;background:#f9fafb}
+button{background:#2457d6;color:white;border:0;border-radius:8px;padding:13px 22px;font-size:16px;cursor:pointer}
+button:disabled{opacity:.5;cursor:not-allowed}
+#preview{max-width:100%;max-height:400px;display:none;margin:20px auto;border-radius:8px}
+.preview-area{text-align:center;background:#f0f2f5;padding:15px;border-radius:10px;margin-top:15px}
+#status{font-weight:bold;margin-top:15px}
+.download{display:none;margin-top:15px;text-decoration:none;background:#16834b;color:white;padding:12px 20px;border-radius:8px}
+footer{text-align:center;padding:25px;background:white;margin-top:35px}
+footer a{color:#2457d6;margin:0 8px}
+</style>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"SoftwareApplication",
+ "name":"Free Image Background Remover",
+ "applicationCategory":"MultimediaApplication",
+ "operatingSystem":"Any",
+ "description":"Remove image backgrounds online and download transparent PNG images.",
+ "url":"https://free-online-tools-auq.pages.dev/image-background-remover/",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}
+}
+</script>
+</head>
+
+<body>
+<header>
+<a href="/">← Free Online Tools – Home</a>
+</header>
+
+<main>
+<section class="card">
+<h1>Free Image Background Remover Online</h1>
+
+<p>Remove backgrounds from your photos with our free AI image background remover. Upload an image, let the AI process it, and download your image with a transparent background in PNG format.</p>
+
+<h2>Remove Image Background</h2>
+
+<label for="imageFile">Choose an image from your device:</label>
+<input class="upload" type="file" id="imageFile" accept="image/png,image/jpeg,image/webp">
+
+<div class="preview-area">
+<img id="preview" alt="Image background removal preview">
+<p id="previewText">Your image preview will appear here.</p>
+</div>
+
+<button id="removeBtn" disabled>Remove Background</button>
+<p id="status" aria-live="polite"></p>
+<a id="downloadBtn" class="download" download="background-removed.png">Download Transparent PNG</a>
+</section>
+
+<article>
+<h2>How to Remove an Image Background</h2>
+<ol>
+<li>Choose a JPG, PNG or WebP image from your device.</li>
+<li>Click the Remove Background button.</li>
+<li>Wait while the AI processes your image.</li>
+<li>Preview the result.</li>
+<li>Click Download Transparent PNG to save your image.</li>
+</ol>
+</article>
+
+<article>
+<h2>Why Use Our Free Background Remover?</h2>
+<ul>
+<li>Free online image background removal.</li>
+<li>AI-powered background detection.</li>
+<li>Download results in PNG format.</li>
+<li>No software installation required.</li>
+<li>Simple interface for everyday image editing.</li>
+</ul>
+<p>Image processing takes place in your browser using an AI model. Your selected image is not uploaded to our website by this tool. The AI model may need to download on first use.</p>
+</article>
+
+<article>
+<h2>Frequently Asked Questions</h2>
+
+<h3>Is this image background remover free?</h3>
+<p>Yes. You can use this online tool without paying a fee.</p>
+
+<h3>Which image formats are supported?</h3>
+<p>You can select JPG, PNG and WebP images.</p>
+
+<h3>What format is the result?</h3>
+<p>The processed image can be downloaded as a PNG with a transparent background.</p>
+
+<h3>Does it work on mobile phones?</h3>
+<p>Yes. You can use it in a modern mobile or desktop browser. Processing speed depends on your device.</p>
+
+<h3>Are my images uploaded to a server?</h3>
+<p>The image processing is performed in your browser. Your selected image is not sent to our website by this tool.</p>
+</article>
+
+<p><a href="/">Explore more free online tools</a></p>
+<p><a href="/pdf-merger/">Try our Free PDF Merger Online</a></p>
+</main>
+
+<footer>
+<a href="/">Home</a>
+<a href="/#about">About Us</a>
+<a href="/#contact">Contact Us</a>
+<p>© 2026 Free Online Tools. All rights reserved.</p>
+</footer>
+
+<script type="module">
+import { removeBackground } from "https://esm.sh/@imgly/background-removal@1.5.5";
+
+const imageFile = document.getElementById("imageFile");
+const removeBtn = document.getElementById("removeBtn");
+const preview = document.getElementById("preview");
+const previewText = document.getElementById("previewText");
+const statusBox = document.getElementById("status");
+const downloadBtn = document.getElementById("downloadBtn");
+
+let selectedFile = null;
+let originalUrl = null;
+let resultUrl = null;
+
+imageFile.addEventListener("change", () => {
+  selectedFile = imageFile.files[0] || null;
+  downloadBtn.style.display = "none";
+  statusBox.textContent = "";
+
+  if (originalUrl) URL.revokeObjectURL(originalUrl);
+  if (resultUrl) URL.revokeObjectURL(resultUrl);
+
+  resultUrl = null;
+
+  if (!selectedFile) {
+    preview.style.display = "none";
+    previewText.style.display = "block";
+    removeBtn.disabled = true;
+    return;
+  }
+
+  originalUrl = URL.createObjectURL(selectedFile);
+  preview.src = originalUrl;
+  preview.style.display = "block";
+  previewText.style.display = "none";
+  removeBtn.disabled = false;
+});
+
+removeBtn.addEventListener("click", async () => {
+  if (!selectedFile) return;
+
+  removeBtn.disabled = true;
+  imageFile.disabled = true;
+  downloadBtn.style.display = "none";
+  statusBox.textContent = "Loading AI model and removing background. Please wait...";
+
+  try {
+    const resultBlob = await removeBackground(selectedFile);
+    resultUrl = URL.createObjectURL(resultBlob);
+
+    preview.src = resultUrl;
+    downloadBtn.href = resultUrl;
+    downloadBtn.style.display = "inline-block";
+    statusBox.textContent = "Success! Your background has been removed.";
+  } catch (error) {
+    console.error(error);
+    statusBox.textContent = "Sorry, processing failed. Please try another image or reload the page.";
+  } finally {
+    removeBtn.disabled = false;
+    imageFile.disabled = false;
+  }
+});
+</script>
+</body>
+</html>
