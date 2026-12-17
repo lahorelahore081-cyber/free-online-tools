@@ -51,6 +51,29 @@ footer{background:#25262b;margin-top:30px;padding:48px max(5vw,24px) 25px}footer
 @media(max-width:390px){.tools{grid-template-columns:1fr}}
 </style>
 
+
+<style id="supabase-auth-styles">
+.auth-modal-backdrop{position:fixed;inset:0;background:rgba(20,22,28,.58);display:none;align-items:center;justify-content:center;padding:18px;z-index:9999}
+.auth-modal-backdrop.open{display:flex}
+.auth-modal{width:min(100%,440px);background:#fff;border-radius:16px;padding:28px;box-shadow:0 24px 80px rgba(0,0,0,.25);position:relative;color:#25262b}
+.auth-modal h2{font-size:25px;margin:0 0 7px;letter-spacing:-.5px}
+.auth-modal .auth-subtitle{font-size:13px;color:#70747d;margin:0 0 18px}
+.auth-modal label{display:block;font-size:13px;font-weight:700;margin:13px 0 5px}
+.auth-modal input{margin:0;padding:12px 13px}
+.auth-modal .auth-submit{width:100%;margin-top:18px;padding:13px;background:#e5322d;color:#fff}
+.auth-modal .auth-close{position:absolute;right:14px;top:12px;background:transparent;color:#555;padding:7px 10px;font-size:22px;margin:0}
+.auth-modal .auth-switch{display:flex;gap:8px;margin:0 0 18px}
+.auth-modal .auth-switch button{flex:1;background:#f3f3f5;color:#3c3e45;margin:0;padding:10px}
+.auth-modal .auth-switch button.active{background:#292a30;color:#fff}
+.auth-modal .auth-message{display:none;margin-top:13px;padding:10px 12px;border-radius:8px;font-size:13px;line-height:1.5;background:#f3f5f7;color:#343740}
+.auth-modal .auth-message.error{display:block;background:#fff0ef;color:#a52d27}
+.auth-modal .auth-message.success{display:block;background:#edf8f0;color:#176b35}
+.auth-modal .auth-links{display:flex;justify-content:space-between;gap:12px;margin-top:13px;flex-wrap:wrap}
+.auth-modal .auth-links button{background:transparent;color:#d93630;padding:4px 0;margin:0;font-size:12px}
+.auth-modal [hidden]{display:none!important}
+@media(max-width:480px){.auth-modal{padding:23px 18px}.auth-modal h2{font-size:22px}}
+</style>
+
 </head>
 <body>
 <header class="site-header"><h1 class="brand"><a href="#" onclick="showPage('home');return false;">▣ <span>FREE ONLINE TOOLS</span></a></h1><nav class="main-nav" aria-label="Main navigation"><a href="#merge" onclick="document.getElementById('mergeFiles').scrollIntoView({behavior:'smooth'});return false;">Merge PDF</a><a href="#split" onclick="document.getElementById('splitFile').scrollIntoView({behavior:'smooth'});return false;">Split PDF</a><a href="#compress" onclick="document.getElementById('compressButton').scrollIntoView({behavior:'smooth'});return false;">Compress PDF</a><a href="#all-tools" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">All PDF Tools</a></nav><div class="auth-nav"><button class="login-btn" type="button" onclick="showAuthNotice()">Login</button><button class="signup-btn" type="button" onclick="showAuthNotice()">Sign up</button></div></header>
@@ -198,11 +221,158 @@ footer{background:#25262b;margin-top:30px;padding:48px max(5vw,24px) 25px}footer
 <p>For questions about these terms, email <a href="mailto:lahorelahore081@gmail.com">lahorelahore081@gmail.com</a>.</p>
 </section>
 </main>
+
+<div class="auth-modal-backdrop" id="authModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+  <div class="auth-modal">
+    <button class="auth-close" type="button" id="authClose" aria-label="Close">×</button>
+    <h2 id="authModalTitle">Welcome back</h2>
+    <p class="auth-subtitle" id="authModalSubtitle">Sign in to your Free Online Tools account.</p>
+    <div class="auth-switch">
+      <button type="button" id="authLoginTab" class="active">Login</button>
+      <button type="button" id="authSignupTab">Sign up</button>
+    </div>
+    <form id="authForm">
+      <label for="authName" id="authNameLabel" hidden>Your name</label>
+      <input id="authName" type="text" autocomplete="name" placeholder="Your name" hidden>
+      <label for="authEmail">Email address</label>
+      <input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <label for="authPassword">Password</label>
+      <input id="authPassword" type="password" autocomplete="current-password" placeholder="At least 6 characters" minlength="6" required>
+      <button class="auth-submit" id="authSubmit" type="submit">Login</button>
+    </form>
+    <div class="auth-links">
+      <button type="button" id="authForgot">Forgot password?</button>
+      <button type="button" id="authLogout" hidden>Log out</button>
+    </div>
+    <div class="auth-message" id="authMessage" role="status" aria-live="polite"></div>
+  </div>
+</div>
+
 <footer><div class="footer-cols"><div><h3>PRODUCT</h3><a href="#" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">All PDF Tools</a><a href="#" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">Convert PDF</a><a href="#" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">Image Tools</a><a href="#" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">Text &amp; Other</a></div><div><h3>RESOURCES</h3><a href="#" onclick="showPage('about');return false;">About Us</a><a href="#" onclick="showPage('contact');return false;">Contact Us</a><a href="#" onclick="document.getElementById('categoryTabs').scrollIntoView({behavior:'smooth'});return false;">All Workflows</a></div><div><h3>LEGAL</h3><a href="#" onclick="showPage('privacy');return false;">Privacy Policy</a><a href="#" onclick="showPage('terms');return false;">Terms &amp; Conditions</a></div></div><p>© 2026 Free Online Tools. Free tools for everyday digital tasks.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-function showAuthNotice(){alert('User accounts are not enabled yet. All currently available tools can be used without signing up.');}
+
+// Supabase browser authentication: only the Project URL and publishable key belong here.
+const SUPABASE_URL = 'https://ubfhtcarwtxyhdosxaor.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_QYaNz-H2fhggfpxHtCjmtA_RtSEfcVk';
+const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+
+let authMode = 'login';
+function authMessage(message, type='success'){
+ const box = $('authMessage');
+ box.textContent = message;
+ box.className = 'auth-message ' + type;
+ box.style.display = 'block';
+}
+function clearAuthMessage(){
+ const box = $('authMessage');
+ box.textContent = '';
+ box.className = 'auth-message';
+ box.style.display = 'none';
+}
+function setAuthMode(mode){
+ if(mode==='account'){
+  authMode='account'; clearAuthMessage();
+  $('authModalTitle').textContent='Your account'; $('authModalSubtitle').textContent='You are signed in to Free Online Tools.';
+  $('authForm').hidden=true; $('authLoginTab').hidden=true; $('authSignupTab').hidden=true; $('authForgot').hidden=true; $('authLogout').hidden=false;
+  return;
+ }
+ $('authForm').hidden=false; $('authLoginTab').hidden=false; $('authSignupTab').hidden=false; $('authLogout').hidden=true;
+ authMode = mode;
+ clearAuthMessage();
+ const signup = mode === 'signup';
+ $('authModalTitle').textContent = signup ? 'Create your account' : 'Welcome back';
+ $('authModalSubtitle').textContent = signup ? 'Sign up with your email address.' : 'Sign in to your Free Online Tools account.';
+ $('authName').hidden = !signup;
+ $('authNameLabel').hidden = !signup;
+ $('authName').required = signup;
+ $('authPassword').autocomplete = signup ? 'new-password' : 'current-password';
+ $('authSubmit').textContent = signup ? 'Create account' : 'Login';
+ $('authLoginTab').classList.toggle('active', !signup);
+ $('authSignupTab').classList.toggle('active', signup);
+ $('authForgot').hidden = signup;
+}
+function showAuthNotice(mode='login'){
+ $('authModalBackdrop').classList.add('open');
+ document.body.style.overflow = 'hidden';
+ $('authLogout').hidden = true;
+ setAuthMode(mode);
+}
+function closeAuthModal(){
+ $('authModalBackdrop').classList.remove('open');
+ document.body.style.overflow = '';
+}
+function updateAuthHeader(user){
+ const buttons = document.querySelectorAll('.auth-nav button');
+ if(user){
+   buttons[0].textContent = user.user_metadata?.full_name || user.email?.split('@')[0] || 'Account';
+   buttons[0].onclick = () => showAuthNotice('account');
+   buttons[1].textContent = 'Log out';
+   buttons[1].onclick = async () => {
+     const {error} = await supabaseClient.auth.signOut();
+     if(error) alert(error.message);
+     else { closeAuthModal(); alert('You have been logged out.'); }
+   };
+ } else {
+   buttons[0].textContent = 'Login';
+   buttons[0].onclick = () => showAuthNotice('login');
+   buttons[1].textContent = 'Sign up';
+   buttons[1].onclick = () => showAuthNotice('signup');
+ }
+}
+
 const $ = id => document.getElementById(id);
+
+$('authLoginTab').addEventListener('click',()=>setAuthMode('login'));
+$('authSignupTab').addEventListener('click',()=>setAuthMode('signup'));
+$('authClose').addEventListener('click',closeAuthModal);
+$('authModalBackdrop').addEventListener('click',e=>{if(e.target===$('authModalBackdrop'))closeAuthModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAuthModal();});
+$('authLogout').addEventListener('click',async()=>{const {error}=await supabaseClient.auth.signOut();if(error)authMessage(error.message,'error');else{closeAuthModal();}});
+$('authForgot').addEventListener('click',async()=>{
+ const email=$('authEmail').value.trim();
+ if(!email){authMessage('Enter your email address first, then choose Forgot password.','error');return;}
+ const {error}=await supabaseClient.auth.resetPasswordForEmail(email,{redirectTo:SUPABASE_URL.replace('https://ubfhtcarwtxyhdosxaor.supabase.co','https://free-online-tools-auq.pages.dev')});
+ if(error)authMessage(error.message,'error');
+ else authMessage('Password reset instructions have been sent if this email is registered. Check your inbox.','success');
+});
+$('authForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const email=$('authEmail').value.trim();
+ const password=$('authPassword').value;
+ const submit=$('authSubmit');
+ submit.disabled=true;
+ clearAuthMessage();
+ try{
+  if(authMode==='signup'){
+   const fullName=$('authName').value.trim();
+   const {data,error}=await supabaseClient.auth.signUp({
+    email,password,
+    options:{data:{full_name:fullName},emailRedirectTo:'https://free-online-tools-auq.pages.dev/'}
+   });
+   if(error)throw error;
+   if(data.session){
+    authMessage('Your account has been created and you are signed in.','success');
+    updateAuthHeader(data.user);
+   }else{
+    authMessage('Account created. Please check your email and click the confirmation link before logging in.','success');
+   }
+  }else{
+   const {data,error}=await supabaseClient.auth.signInWithPassword({email,password});
+   if(error)throw error;
+   authMessage('Login successful. Welcome back!','success');
+   updateAuthHeader(data.user);
+   setTimeout(closeAuthModal,900);
+  }
+ }catch(error){
+  authMessage(error.message || 'Authentication failed. Please try again.','error');
+ }finally{
+  submit.disabled=false;
+ }
+});
+supabaseClient.auth.getSession().then(({data})=>updateAuthHeader(data.session?.user||null));
+supabaseClient.auth.onAuthStateChange((_event,session)=>updateAuthHeader(session?.user||null));
 
 function showPage(name){
  const home=name==='home';
