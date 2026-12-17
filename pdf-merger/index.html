@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Free PDF Merger Online – Combine PDF Files | Free Online Tools</title>
+  <meta name="description" content="Merge PDF files online for free. Combine multiple PDF documents into one file quickly and easily. No software installation required.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://free-online-tools-auq.pages.dev/pdf-merger/">
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #202938;
+      line-height: 1.7;
+    }
+    header {
+      background: #fff;
+      padding: 18px 6%;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    header a {
+      color: #2457d6;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      max-width: 900px;
+      margin: 35px auto;
+      padding: 20px;
+    }
+    .tool, article {
+      background: white;
+      padding: 28px;
+      border-radius: 14px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 18px rgba(0,0,0,.05);
+    }
+    h1, h2 { line-height: 1.3; }
+    h1 { font-size: 34px; }
+    .upload {
+      display: block;
+      width: 100%;
+      padding: 25px;
+      margin: 18px 0;
+      border: 2px dashed #9ca3af;
+      border-radius: 10px;
+      background: #f9fafb;
+    }
+    button {
+      background: #2457d6;
+      color: white;
+      border: 0;
+      border-radius: 8px;
+      padding: 13px 22px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    #status { margin-top: 15px; font-weight: bold; }
+    .file-list { padding-left: 22px; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: white;
+      margin-top: 35px;
+    }
+    footer a { color: #2457d6; margin: 0 8px; }
+  </style>
+
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Free PDF Merger Online",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "description": "A free browser-based tool to combine multiple PDF files into one document.",
+    "url": "https://free-online-tools-auq.pages.dev/pdf-merger/",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+</head>
+
+<body>
+<header>
+  <a href="/">← Free Online Tools – Home</a>
+</header>
+
+<main>
+  <section class="tool">
+    <h1>Free PDF Merger Online</h1>
+    <p>Combine multiple PDF files into one document with our free online PDF merger. Select your PDF files, arrange them in the order you want, and download your merged PDF.</p>
+
+    <h2>Merge Your PDF Files</h2>
+    <label for="pdfFiles">Choose two or more PDF files:</label>
+    <input class="upload" type="file" id="pdfFiles" accept="application/pdf,.pdf" multiple>
+
+    <ul id="fileList" class="file-list"></ul>
+
+    <button id="mergeBtn" disabled>Merge PDF Files</button>
+    <p id="status" aria-live="polite"></p>
+  </section>
+
+  <article>
+    <h2>How to Merge PDF Files Online</h2>
+    <ol>
+      <li>Click the file selection area.</li>
+      <li>Select two or more PDF documents from your device.</li>
+      <li>Check the selected file names and their order.</li>
+      <li>Click the Merge PDF Files button.</li>
+      <li>Download your combined PDF document.</li>
+    </ol>
+  </article>
+
+  <article>
+    <h2>Why Use Our Free PDF Merger?</h2>
+    <ul>
+      <li>Free PDF merging in your web browser.</li>
+      <li>No software installation required.</li>
+      <li>Combine multiple PDF documents into one file.</li>
+      <li>Simple and easy-to-use interface.</li>
+    </ul>
+    <p>PDF files are processed in your browser using a JavaScript PDF library. The selected files are not uploaded to our website by this tool.</p>
+  </article>
+
+  <article>
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>Is this PDF merger free?</h3>
+    <p>Yes. You can use this PDF merger tool without paying a fee.</p>
+
+    <h3>Can I combine multiple PDF files?</h3>
+    <p>Yes. Select two or more PDF files to combine them into one document.</p>
+
+    <h3>Do I need to install software?</h3>
+    <p>No. You can use this tool directly in a modern web browser.</p>
+
+    <h3>Are my PDF files uploaded?</h3>
+    <p>The merging process takes place locally in your browser. Your selected PDF documents are not sent to our website.</p>
+  </article>
+
+  <p><a href="/">Explore more free online tools</a></p>
+</main>
+
+<footer>
+  <a href="/">Home</a>
+  <a href="/#about">About Us</a>
+  <a href="/#contact">Contact Us</a>
+  <p>© 2026 Free Online Tools. All rights reserved.</p>
+</footer>
+
+<script>
+const fileInput = document.getElementById("pdfFiles");
+const mergeBtn = document.getElementById("mergeBtn");
+const fileList = document.getElementById("fileList");
+const statusBox = document.getElementById("status");
+
+fileInput.addEventListener("change", () => {
+  fileList.innerHTML = "";
+  const files = Array.from(fileInput.files || []);
+
+  files.forEach(file => {
+    const item = document.createElement("li");
+    item.textContent = file.name;
+    fileList.appendChild(item);
+  });
+
+  mergeBtn.disabled = files.length < 2;
+  statusBox.textContent = files.length < 2
+    ? "Please select at least two PDF files."
+    : files.length + " PDF files selected.";
+});
+
+mergeBtn.addEventListener("click", async () => {
+  const files = Array.from(fileInput.files || []);
+  if (files.length < 2) return;
+
+  mergeBtn.disabled = true;
+  statusBox.textContent = "Merging your PDF files...";
+
+  try {
+    const mergedPdf = await PDFLib.PDFDocument.create();
+
+    for (const file of files) {
+      const bytes = await file.arrayBuffer();
+      const pdf = await PDFLib.PDFDocument.load(bytes);
+      const pages = await mergedPdf.copyPages(pdf, pdf.getPageIndices());
+      pages.forEach(page => mergedPdf.addPage(page));
+    }
+
+    const mergedBytes = await mergedPdf.save();
+    const blob = new Blob([mergedBytes], { type: "application/pdf" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = "merged-document.pdf";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+
+    URL.revokeObjectURL(url);
+    statusBox.textContent = "Success! Your merged PDF has been downloaded.";
+  } catch (error) {
+    console.error(error);
+    statusBox.textContent = "Unable to merge these files. Please check that all files are valid PDFs.";
+  } finally {
+    mergeBtn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>
