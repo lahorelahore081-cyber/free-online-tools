@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Image Compressor Online - Reduce Image Size | Free Online Tools</title>
+
+<meta name="description" content="Compress JPG, PNG and WebP images online for free. Reduce image file size while maintaining quality. No signup required.">
+<meta name="keywords" content="image compressor, compress image online, reduce image size, free image compressor, JPG compressor, PNG compressor">
+<link rel="canonical" href="https://free-online-tools-auq.pages.dev/image-compressor/">
+
+<meta property="og:title" content="Free Online Image Compressor">
+<meta property="og:description" content="Compress images online for free with adjustable quality.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://free-online-tools-auq.pages.dev/image-compressor/">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"SoftwareApplication",
+ "name":"Free Online Image Compressor",
+ "applicationCategory":"MultimediaApplication",
+ "operatingSystem":"Any",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+ "description":"Free browser-based image compression tool."
+}
+</script>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f6f8fc;
+ color:#202b3c;
+}
+header{
+ background:#fff;
+ padding:18px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #e5eaf1;
+}
+.logo{font-size:22px;font-weight:800;color:#3157d5}
+nav a{margin-left:20px;text-decoration:none;color:#344054;font-weight:600}
+main{max-width:1050px;margin:45px auto;padding:0 20px}
+.hero{text-align:center;margin-bottom:30px}
+h1{font-size:36px;margin-bottom:12px}
+.hero p{color:#667085;font-size:17px}
+.tool{
+ background:#fff;
+ border:1px solid #e4e9f2;
+ border-radius:16px;
+ padding:30px;
+ box-shadow:0 5px 25px rgba(20,40,80,.05);
+}
+.upload{
+ border:2px dashed #9aafe8;
+ background:#f7f9ff;
+ border-radius:13px;
+ padding:45px 15px;
+ text-align:center;
+}
+.upload input{margin-top:15px;max-width:100%}
+label{display:block;font-weight:bold;margin:25px 0 10px}
+input[type=range]{width:100%;cursor:pointer}
+button,.download{
+ display:inline-block;
+ border:0;
+ background:#3157d5;
+ color:#fff;
+ padding:13px 23px;
+ border-radius:8px;
+ font-size:15px;
+ font-weight:bold;
+ cursor:pointer;
+ text-decoration:none;
+ margin-top:20px;
+}
+button:disabled{opacity:.5;cursor:not-allowed}
+.result{
+ margin-top:25px;
+ padding:18px;
+ background:#f5f7fb;
+ border-radius:10px;
+ display:none;
+}
+.result img{max-width:100%;max-height:350px;margin-top:15px}
+.stats{line-height:1.9;color:#344054}
+.info{margin-top:40px;line-height:1.8;color:#475467}
+.info h2{color:#202b3c;margin-top:30px}
+footer{text-align:center;padding:30px;background:#fff;margin-top:50px}
+footer a{color:#3157d5;margin:0 8px;text-decoration:none}
+@media(max-width:600px){
+ header{flex-direction:column;gap:15px}
+ nav a{margin:0 6px;font-size:13px}
+ h1{font-size:27px}
+ .tool{padding:18px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">FREE ONLINE TOOLS</div>
+<nav>
+<a href="/">Home</a>
+<a href="/pdf-merger/">PDF Merger</a>
+<a href="/image-background-remover/">Background Remover</a>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+<h1>Free Online Image Compressor</h1>
+<p>Compress JPG, PNG and other images to reduce file size while maintaining quality.</p>
+</section>
+
+<section class="tool">
+
+<div class="upload">
+<h2>Upload Your Image</h2>
+<p>Select an image from your device to get started.</p>
+<input type="file" id="imageFile" accept="image/jpeg,image/png,image/webp">
+</div>
+
+<label for="quality">Image Quality: <span id="qualityValue">75</span>%</label>
+<input type="range" id="quality" min="10" max="100" value="75">
+
+<button id="compressBtn" disabled>Compress Image</button>
+
+<div class="result" id="result">
+<h2>Compression Result</h2>
+<div class="stats" id="stats"></div>
+<img id="preview" alt="Compressed image preview">
+<br>
+<a id="downloadBtn" class="download" download="compressed-image.webp">Download Compressed Image</a>
+</div>
+
+</section>
+
+<section class="info">
+<h2>How to Compress an Image Online</h2>
+<p>1. Select an image from your computer or mobile device.</p>
+<p>2. Adjust the image quality using the slider.</p>
+<p>3. Click Compress Image.</p>
+<p>4. Download your compressed image.</p>
+
+<h2>Why Use Our Free Image Compressor?</h2>
+<p>Our free image compressor works directly in your browser. It helps reduce image file sizes for websites, social media and online sharing. Your selected image is processed locally in your browser and is not uploaded to our server.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Is this image compressor free?</h3>
+<p>Yes. You can use this image compressor for free.</p>
+
+<h3>Can I compress JPG and PNG images?</h3>
+<p>Yes. JPG and PNG images are supported. The compressed output is WebP format.</p>
+
+<h3>Are my images uploaded to a server?</h3>
+<p>No. Image compression happens locally in your browser.</p>
+
+<h3>Can I adjust image quality?</h3>
+<p>Yes. Use the quality slider to select your preferred compression level.</p>
+
+<h2>Explore More Free Tools</h2>
+<p>
+<a href="/">All Free Online Tools</a> |
+<a href="/pdf-merger/">PDF Merger</a> |
+<a href="/image-background-remover/">Background Remover</a>
+</p>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Free Online Tools</p>
+<a href="/">Home</a>
+<a href="/about/">About Us</a>
+<a href="/contact/">Contact Us</a>
+<a href="/privacy-policy/">Privacy Policy</a>
+<a href="/terms/">Terms & Conditions</a>
+</footer>
+
+<script>
+const fileInput=document.getElementById("imageFile");
+const quality=document.getElementById("quality");
+const qualityValue=document.getElementById("qualityValue");
+const compressBtn=document.getElementById("compressBtn");
+const result=document.getElementById("result");
+const stats=document.getElementById("stats");
+const preview=document.getElementById("preview");
+const downloadBtn=document.getElementById("downloadBtn");
+
+let compressedURL=null;
+
+quality.addEventListener("input",()=>{
+ qualityValue.textContent=quality.value;
+});
+
+fileInput.addEventListener("change",()=>{
+ result.style.display="none";
+ compressBtn.disabled=true;
+
+ if(compressedURL){
+  URL.revokeObjectURL(compressedURL);
+  compressedURL=null;
+ }
+
+ const file=fileInput.files[0];
+ if(!file)return;
+
+ if(!file.type.startsWith("image/")){
+  alert("Please select a valid image.");
+  fileInput.value="";
+  return;
+ }
+
+ compressBtn.disabled=false;
+});
+
+compressBtn.addEventListener("click",()=>{
+ const file=fileInput.files[0];
+ if(!file)return;
+
+ compressBtn.disabled=true;
+ compressBtn.textContent="Compressing...";
+
+ const image=new Image();
+ const reader=new FileReader();
+
+ reader.onload=e=>{
+  image.onload=()=>{
+   const canvas=document.createElement("canvas");
+   canvas.width=image.naturalWidth;
+   canvas.height=image.naturalHeight;
+
+   const ctx=canvas.getContext("2d");
+   ctx.drawImage(image,0,0);
+
+   canvas.toBlob(blob=>{
+    compressBtn.disabled=false;
+    compressBtn.textContent="Compress Image";
+
+    if(!blob){
+     alert("Compression failed. Please try another image.");
+     return;
+    }
+
+    if(compressedURL)URL.revokeObjectURL(compressedURL);
+    compressedURL=URL.createObjectURL(blob);
+
+    preview.src=compressedURL;
+    downloadBtn.href=compressedURL;
+
+    const oldSize=file.size;
+    const newSize=blob.size;
+    const reduction=Math.max(0,((oldSize-newSize)/oldSize)*100);
+
+    stats.innerHTML=
+     "Original size: "+(oldSize/1024).toFixed(2)+" KB<br>"+
+     "Compressed size: "+(newSize/1024).toFixed(2)+" KB<br>"+
+     "Size reduction: "+reduction.toFixed(1)+"%<br>"+
+     "Image dimensions: "+image.naturalWidth+" × "+image.naturalHeight+" px";
+
+    result.style.display="block";
+
+   },"image/webp",Number(quality.value)/100);
+
+  };
+
+  image.onerror=()=>{
+   compressBtn.disabled=false;
+   compressBtn.textContent="Compress Image";
+   alert("Could not read this image.");
+  };
+
+  image.src=e.target.result;
+ };
+
+ reader.onerror=()=>{
+  compressBtn.disabled=false;
+  compressBtn.textContent="Compress Image";
+  alert("Could not open the selected file.");
+ };
+
+ reader.readAsDataURL(file);
+});
+</script>
+
+</body>
+</html>
