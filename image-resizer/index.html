@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Image Resizer Online - Resize Images | Free Online Tools</title>
+<meta name="description" content="Resize JPG, PNG and WebP images online for free. Set custom image width and height, maintain aspect ratio and download resized images.">
+<meta name="keywords" content="image resizer, resize image online, change image size, photo resizer, resize JPG, resize PNG">
+
+<link rel="canonical" href="https://free-online-tools-auq.pages.dev/image-resizer/">
+
+<meta property="og:title" content="Free Online Image Resizer">
+<meta property="og:description" content="Resize images online for free with custom dimensions.">
+<meta property="og:url" content="https://free-online-tools-auq.pages.dev/image-resizer/">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"SoftwareApplication",
+ "name":"Free Online Image Resizer",
+ "applicationCategory":"MultimediaApplication",
+ "operatingSystem":"Any",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+ "description":"Free browser-based image resizing tool."
+}
+</script>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f6f8fc;color:#202b3c}
+header{background:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e5eaf1}
+.logo{font-size:22px;font-weight:800;color:#3157d5}
+nav a{margin-left:18px;text-decoration:none;color:#344054;font-weight:600}
+main{max-width:1050px;margin:45px auto;padding:0 20px}
+.hero{text-align:center;margin-bottom:30px}
+h1{font-size:36px;margin-bottom:12px}
+.hero p{color:#667085;font-size:17px}
+.tool{background:white;border:1px solid #e4e9f2;border-radius:16px;padding:30px;box-shadow:0 5px 25px rgba(20,40,80,.05)}
+.upload{border:2px dashed #9aafe8;background:#f7f9ff;border-radius:13px;padding:40px 15px;text-align:center}
+.upload input{margin-top:15px;max-width:100%}
+label{display:block;font-weight:bold;margin:20px 0 8px}
+input[type=number]{width:100%;padding:12px;border:1px solid #ccd4e1;border-radius:8px;font-size:16px}
+.dimensions{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+button,.download{display:inline-block;border:0;background:#3157d5;color:white;padding:13px 23px;border-radius:8px;font-size:15px;font-weight:bold;cursor:pointer;text-decoration:none;margin-top:20px}
+button:disabled{opacity:.5;cursor:not-allowed}
+.check{display:flex;align-items:center;gap:9px;margin-top:18px}
+.check input{width:18px;height:18px}
+.result{display:none;margin-top:25px;padding:18px;background:#f5f7fb;border-radius:10px}
+.result img{max-width:100%;max-height:350px;margin-top:15px}
+.info{margin-top:40px;line-height:1.8;color:#475467}
+.info h2{color:#202b3c;margin-top:30px}
+footer{text-align:center;padding:30px;background:white;margin-top:50px}
+footer a{color:#3157d5;margin:0 8px;text-decoration:none}
+@media(max-width:600px){
+ header{flex-direction:column;gap:15px}
+ nav a{margin:0 6px;font-size:13px}
+ h1{font-size:27px}
+ .tool{padding:18px}
+ .dimensions{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">FREE ONLINE TOOLS</div>
+<nav>
+<a href="/">Home</a>
+<a href="/pdf-merger/">PDF Merger</a>
+<a href="/image-compressor/">Image Compressor</a>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+<h1>Free Online Image Resizer</h1>
+<p>Resize your images to any custom width and height in seconds.</p>
+</section>
+
+<section class="tool">
+
+<div class="upload">
+<h2>Upload Your Image</h2>
+<p>Select JPG, PNG or WebP image from your device.</p>
+<input type="file" id="imageFile" accept="image/jpeg,image/png,image/webp">
+</div>
+
+<div class="dimensions">
+<div>
+<label for="width">Width (pixels)</label>
+<input type="number" id="width" min="1" max="10000" placeholder="Enter width">
+</div>
+<div>
+<label for="height">Height (pixels)</label>
+<input type="number" id="height" min="1" max="10000" placeholder="Enter height">
+</div>
+</div>
+
+<div class="check">
+<input type="checkbox" id="ratio" checked>
+<label for="ratio" style="margin:0">Maintain aspect ratio</label>
+</div>
+
+<p id="originalInfo"></p>
+
+<button id="resizeBtn" disabled>Resize Image</button>
+
+<div class="result" id="result">
+<h2>Resized Image Preview</h2>
+<p id="newInfo"></p>
+<img id="preview" alt="Resized image preview">
+<br>
+<a id="downloadBtn" class="download" download="resized-image.png">Download Resized Image</a>
+</div>
+
+</section>
+
+<section class="info">
+
+<h2>How to Resize an Image Online</h2>
+<p>1. Upload an image from your device.</p>
+<p>2. Enter your preferred width and height in pixels.</p>
+<p>3. Keep Maintain Aspect Ratio enabled to preserve image proportions.</p>
+<p>4. Click Resize Image and download your result.</p>
+
+<h2>Why Use Our Free Image Resizer?</h2>
+<p>Resize images for websites, social media, online forms and personal projects. This tool works directly in your browser without uploading your images to a server.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Is this image resizer free?</h3>
+<p>Yes, you can resize images online for free.</p>
+
+<h3>Which image formats are supported?</h3>
+<p>JPG, PNG and WebP images are supported.</p>
+
+<h3>Can I maintain the original proportions?</h3>
+<p>Yes, enable Maintain Aspect Ratio to preserve the original proportions.</p>
+
+<h3>Are my images uploaded to a server?</h3>
+<p>No. Image resizing takes place locally in your browser.</p>
+
+<h2>Explore More Free Tools</h2>
+<p>
+<a href="/">All Free Online Tools</a> |
+<a href="/image-compressor/">Image Compressor</a> |
+<a href="/image-background-remover/">Background Remover</a> |
+<a href="/pdf-merger/">PDF Merger</a>
+</p>
+
+</section>
+</main>
+
+<footer>
+<p>© 2026 Free Online Tools</p>
+<a href="/">Home</a>
+<a href="/about/">About Us</a>
+<a href="/contact/">Contact Us</a>
+<a href="/privacy-policy/">Privacy Policy</a>
+<a href="/terms/">Terms & Conditions</a>
+</footer>
+
+<script>
+const fileInput=document.getElementById("imageFile");
+const widthInput=document.getElementById("width");
+const heightInput=document.getElementById("height");
+const ratio=document.getElementById("ratio");
+const resizeBtn=document.getElementById("resizeBtn");
+const result=document.getElementById("result");
+const preview=document.getElementById("preview");
+const downloadBtn=document.getElementById("downloadBtn");
+
+let image=new Image();
+let originalRatio=1;
+let originalWidth=0;
+let originalHeight=0;
+let resizedURL=null;
+
+function clearResult(){
+ result.style.display="none";
+ if(resizedURL){
+  URL.revokeObjectURL(resizedURL);
+  resizedURL=null;
+ }
+}
+
+fileInput.addEventListener("change",()=>{
+ clearResult();
+ resizeBtn.disabled=true;
+
+ const file=fileInput.files[0];
+ if(!file)return;
+
+ if(!["image/jpeg","image/png","image/webp"].includes(file.type)){
+  alert("Please select a JPG, PNG or WebP image.");
+  fileInput.value="";
+  return;
+ }
+
+ const reader=new FileReader();
+
+ reader.onload=e=>{
+  image.onload=()=>{
+   originalWidth=image.naturalWidth;
+   originalHeight=image.naturalHeight;
+   originalRatio=originalWidth/originalHeight;
+
+   widthInput.value=originalWidth;
+   heightInput.value=originalHeight;
+
+   document.getElementById("originalInfo").textContent=
+    "Original dimensions: "+originalWidth+" × "+originalHeight+" pixels";
+
+   resizeBtn.disabled=false;
+  };
+  image.onerror=()=>alert("Could not open this image.");
+  image.src=e.target.result;
+ };
+
+ reader.onerror=()=>alert("Could not read this image.");
+ reader.readAsDataURL(file);
+});
+
+widthInput.addEventListener("input",()=>{
+ if(ratio.checked && originalWidth){
+  const w=Number(widthInput.value);
+  if(w>0)heightInput.value=Math.round(w/originalRatio);
+ }
+});
+
+heightInput.addEventListener("input",()=>{
+ if(ratio.checked && originalHeight){
+  const h=Number(heightInput.value);
+  if(h>0)widthInput.value=Math.round(h*originalRatio);
+ }
+});
+
+resizeBtn.addEventListener("click",()=>{
+ const w=Number(widthInput.value);
+ const h=Number(heightInput.value);
+
+ if(!image.src || !originalWidth){
+  alert("Please upload an image first.");
+  return;
+ }
+
+ if(!Number.isInteger(w)||!Number.isInteger(h)||w<1||h<1||w>10000||h>10000){
+  alert("Enter valid dimensions between 1 and 10000 pixels.");
+  return;
+ }
+
+ if(w*h>40000000){
+  alert("The requested image is too large. Please use smaller dimensions.");
+  return;
+ }
+
+ resizeBtn.disabled=true;
+ resizeBtn.textContent="Resizing...";
+
+ const canvas=document.createElement("canvas");
+ canvas.width=w;
+ canvas.height=h;
+
+ const ctx=canvas.getContext("2d");
+ ctx.drawImage(image,0,0,w,h);
+
+ const file=fileInput.files[0];
+ const outputType=file.type==="image/png"?"image/png":
+  file.type==="image/webp"?"image/webp":"image/jpeg";
+
+ canvas.toBlob(blob=>{
+  resizeBtn.disabled=false;
+  resizeBtn.textContent="Resize Image";
+
+  if(!blob){
+   alert("Image resizing failed.");
+   return;
+  }
+
+  clearResult();
+  resizedURL=URL.createObjectURL(blob);
+  preview.src=resizedURL;
+
+  downloadBtn.href=resizedURL;
+  downloadBtn.download="resized-image."+
+   (outputType==="image/png"?"png":
+   outputType==="image/webp"?"webp":"jpg");
+
+  document.getElementById("newInfo").textContent=
+   "New dimensions: "+w+" × "+h+
+   " pixels | File size: "+(blob.size/1024).toFixed(2)+" KB";
+
+  result.style.display="block";
+ },outputType,0.92);
+});
+</script>
+
+</body>
+</html>
